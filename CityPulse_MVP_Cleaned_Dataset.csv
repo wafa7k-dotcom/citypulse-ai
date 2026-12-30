@@ -1,0 +1,1235 @@
+﻿text,normalized_text,district,complaint_type,category,priority,source,augmentation_method,original_split,split
+يوجد تعدى على رصيف في حي التعاون,يوجد تعدي علي رصيف في حي التعاون,التعاون,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي التعاون,بلاغ عن تعدي علي رصيف في حي التعاون,التعاون,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي التعاون,ملاحظه ميدانيه تعدي علي رصيف في حي التعاون,التعاون,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي التعاون,تم رصد تعدي علي رصيف داخل حي التعاون,التعاون,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي التعاون إلى معالجة مشكلة تعدى على رصيف,يحتاج حي التعاون الي معالجه مشكله تعدي علي رصيف,التعاون,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,test
+يوجد تعدى على رصيف في حي القيروان,يوجد تعدي علي رصيف في حي القيروان,القيروان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي القيروان,بلاغ عن تعدي علي رصيف في حي القيروان,القيروان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي القيروان,ملاحظه ميدانيه تعدي علي رصيف في حي القيروان,القيروان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي القيروان,تم رصد تعدي علي رصيف داخل حي القيروان,القيروان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي القيروان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي القيروان الي معالجه مشكله تعدي علي رصيف,القيروان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي نمار,يوجد تعدي علي رصيف في حي نمار,نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي نمار,بلاغ عن تعدي علي رصيف في حي نمار,نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي نمار,ملاحظه ميدانيه تعدي علي رصيف في حي نمار,نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي نمار,تم رصد تعدي علي رصيف داخل حي نمار,نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي نمار إلى معالجة مشكلة تعدى على رصيف,يحتاج حي نمار الي معالجه مشكله تعدي علي رصيف,نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي ظهرة لبن,يوجد تعدي علي رصيف في حي ظهره لبن,ظهرة لبن,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي ظهرة لبن,بلاغ عن تعدي علي رصيف في حي ظهره لبن,ظهرة لبن,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي ظهرة لبن,ملاحظه ميدانيه تعدي علي رصيف في حي ظهره لبن,ظهرة لبن,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي ظهرة لبن,تم رصد تعدي علي رصيف داخل حي ظهره لبن,ظهرة لبن,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي ظهرة لبن إلى معالجة مشكلة تعدى على رصيف,يحتاج حي ظهره لبن الي معالجه مشكله تعدي علي رصيف,ظهرة لبن,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي البيان,يوجد تعدي علي رصيف في حي البيان,البيان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي البيان,بلاغ عن تعدي علي رصيف في حي البيان,البيان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي البيان,ملاحظه ميدانيه تعدي علي رصيف في حي البيان,البيان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي البيان,تم رصد تعدي علي رصيف داخل حي البيان,البيان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي البيان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي البيان الي معالجه مشكله تعدي علي رصيف,البيان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي البشائر,يوجد تعدي علي رصيف في حي البشاير,البشائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي البشائر,بلاغ عن تعدي علي رصيف في حي البشاير,البشائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي البشائر,ملاحظه ميدانيه تعدي علي رصيف في حي البشاير,البشائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي البشائر,تم رصد تعدي علي رصيف داخل حي البشاير,البشائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي البشائر إلى معالجة مشكلة تعدى على رصيف,يحتاج حي البشاير الي معالجه مشكله تعدي علي رصيف,البشائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي المهدية,يوجد تعدي علي رصيف في حي المهديه,المهدية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المهدية,بلاغ عن تعدي علي رصيف في حي المهديه,المهدية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المهدية,ملاحظه ميدانيه تعدي علي رصيف في حي المهديه,المهدية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي المهدية,تم رصد تعدي علي رصيف داخل حي المهديه,المهدية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المهدية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المهديه الي معالجه مشكله تعدي علي رصيف,المهدية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,test
+يوجد تعدى على رصيف في حي العارض,يوجد تعدي علي رصيف في حي العارض,العارض,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي العارض,بلاغ عن تعدي علي رصيف في حي العارض,العارض,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي العارض,ملاحظه ميدانيه تعدي علي رصيف في حي العارض,العارض,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي العارض,تم رصد تعدي علي رصيف داخل حي العارض,العارض,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,test
+يحتاج حي العارض إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العارض الي معالجه مشكله تعدي علي رصيف,العارض,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العوالى,يوجد تعدي علي رصيف في حي العوالي,العوالى,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي العوالى,بلاغ عن تعدي علي رصيف في حي العوالي,العوالى,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي العوالى,ملاحظه ميدانيه تعدي علي رصيف في حي العوالي,العوالى,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي العوالى,تم رصد تعدي علي رصيف داخل حي العوالي,العوالى,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي العوالى إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العوالي الي معالجه مشكله تعدي علي رصيف,العوالى,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الياسمين,يوجد تعدي علي رصيف في حي الياسمين,الياسمين,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي الياسمين,بلاغ عن تعدي علي رصيف في حي الياسمين,الياسمين,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي الياسمين,ملاحظه ميدانيه تعدي علي رصيف في حي الياسمين,الياسمين,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الياسمين,تم رصد تعدي علي رصيف داخل حي الياسمين,الياسمين,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,validation
+يحتاج حي الياسمين إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الياسمين الي معالجه مشكله تعدي علي رصيف,الياسمين,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العريجاء الوسطى,يوجد تعدي علي رصيف في حي العريجاء الوسطي,العريجاء الوسطى,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي العريجاء الوسطى,بلاغ عن تعدي علي رصيف في حي العريجاء الوسطي,العريجاء الوسطى,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي العريجاء الوسطى,ملاحظه ميدانيه تعدي علي رصيف في حي العريجاء الوسطي,العريجاء الوسطى,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي العريجاء الوسطى,تم رصد تعدي علي رصيف داخل حي العريجاء الوسطي,العريجاء الوسطى,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي العريجاء الوسطى إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العريجاء الوسطي الي معالجه مشكله تعدي علي رصيف,العريجاء الوسطى,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي المعيزيلة,يوجد تعدي علي رصيف في حي المعيزيله,المعيزيلة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المعيزيلة,بلاغ عن تعدي علي رصيف في حي المعيزيله,المعيزيلة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المعيزيلة,ملاحظه ميدانيه تعدي علي رصيف في حي المعيزيله,المعيزيلة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي المعيزيلة,تم رصد تعدي علي رصيف داخل حي المعيزيله,المعيزيلة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المعيزيلة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المعيزيله الي معالجه مشكله تعدي علي رصيف,المعيزيلة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,validation
+يوجد تعدى على رصيف في حي الملقا,يوجد تعدي علي رصيف في حي الملقا,الملقا,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الملقا,بلاغ عن تعدي علي رصيف في حي الملقا,الملقا,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الملقا,ملاحظه ميدانيه تعدي علي رصيف في حي الملقا,الملقا,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي الملقا,تم رصد تعدي علي رصيف داخل حي الملقا,الملقا,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الملقا إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الملقا الي معالجه مشكله تعدي علي رصيف,الملقا,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي المصفاة,يوجد تعدي علي رصيف في حي المصفاه,المصفاة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المصفاة,بلاغ عن تعدي علي رصيف في حي المصفاه,المصفاة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المصفاة,ملاحظه ميدانيه تعدي علي رصيف في حي المصفاه,المصفاة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي المصفاة,تم رصد تعدي علي رصيف داخل حي المصفاه,المصفاة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المصفاة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المصفاه الي معالجه مشكله تعدي علي رصيف,المصفاة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الجنادرية,يوجد تعدي علي رصيف في حي الجنادريه,الجنادرية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الجنادرية,بلاغ عن تعدي علي رصيف في حي الجنادريه,الجنادرية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الجنادرية,ملاحظه ميدانيه تعدي علي رصيف في حي الجنادريه,الجنادرية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الجنادرية,تم رصد تعدي علي رصيف داخل حي الجنادريه,الجنادرية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الجنادرية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الجنادريه الي معالجه مشكله تعدي علي رصيف,الجنادرية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي قرطبة,يوجد تعدي علي رصيف في حي قرطبه,قرطبة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي قرطبة,بلاغ عن تعدي علي رصيف في حي قرطبه,قرطبة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي قرطبة,ملاحظه ميدانيه تعدي علي رصيف في حي قرطبه,قرطبة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي قرطبة,تم رصد تعدي علي رصيف داخل حي قرطبه,قرطبة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي قرطبة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي قرطبه الي معالجه مشكله تعدي علي رصيف,قرطبة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي النرجس,يوجد تعدي علي رصيف في حي النرجس,النرجس,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي النرجس,بلاغ عن تعدي علي رصيف في حي النرجس,النرجس,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي النرجس,ملاحظه ميدانيه تعدي علي رصيف في حي النرجس,النرجس,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي النرجس,تم رصد تعدي علي رصيف داخل حي النرجس,النرجس,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي النرجس إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النرجس الي معالجه مشكله تعدي علي رصيف,النرجس,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي المربع,يوجد تعدي علي رصيف في حي المربع,المربع,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المربع,بلاغ عن تعدي علي رصيف في حي المربع,المربع,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المربع,ملاحظه ميدانيه تعدي علي رصيف في حي المربع,المربع,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المربع,تم رصد تعدي علي رصيف داخل حي المربع,المربع,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المربع إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المربع الي معالجه مشكله تعدي علي رصيف,المربع,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الصحافة,يوجد تعدي علي رصيف في حي الصحافه,الصحافة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الصحافة,بلاغ عن تعدي علي رصيف في حي الصحافه,الصحافة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي الصحافة,ملاحظه ميدانيه تعدي علي رصيف في حي الصحافه,الصحافة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الصحافة,تم رصد تعدي علي رصيف داخل حي الصحافه,الصحافة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الصحافة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الصحافه الي معالجه مشكله تعدي علي رصيف,الصحافة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي المرسلات,يوجد تعدي علي رصيف في حي المرسلات,المرسلات,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المرسلات,بلاغ عن تعدي علي رصيف في حي المرسلات,المرسلات,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي المرسلات,ملاحظه ميدانيه تعدي علي رصيف في حي المرسلات,المرسلات,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المرسلات,تم رصد تعدي علي رصيف داخل حي المرسلات,المرسلات,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,test
+يحتاج حي المرسلات إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المرسلات الي معالجه مشكله تعدي علي رصيف,المرسلات,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العقيق,يوجد تعدي علي رصيف في حي العقيق,العقيق,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي العقيق,بلاغ عن تعدي علي رصيف في حي العقيق,العقيق,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي العقيق,ملاحظه ميدانيه تعدي علي رصيف في حي العقيق,العقيق,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي العقيق,تم رصد تعدي علي رصيف داخل حي العقيق,العقيق,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,test
+يحتاج حي العقيق إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العقيق الي معالجه مشكله تعدي علي رصيف,العقيق,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي حطين,يوجد تعدي علي رصيف في حي حطين,حطين,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي حطين,بلاغ عن تعدي علي رصيف في حي حطين,حطين,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي حطين,ملاحظه ميدانيه تعدي علي رصيف في حي حطين,حطين,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي حطين,تم رصد تعدي علي رصيف داخل حي حطين,حطين,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي حطين إلى معالجة مشكلة تعدى على رصيف,يحتاج حي حطين الي معالجه مشكله تعدي علي رصيف,حطين,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العريجاء الغربية,يوجد تعدي علي رصيف في حي العريجاء الغربيه,العريجاء الغربية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي العريجاء الغربية,بلاغ عن تعدي علي رصيف في حي العريجاء الغربيه,العريجاء الغربية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي العريجاء الغربية,ملاحظه ميدانيه تعدي علي رصيف في حي العريجاء الغربيه,العريجاء الغربية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي العريجاء الغربية,تم رصد تعدي علي رصيف داخل حي العريجاء الغربيه,العريجاء الغربية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي العريجاء الغربية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العريجاء الغربيه الي معالجه مشكله تعدي علي رصيف,العريجاء الغربية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي جامعة الامام محمد بن سعود,يوجد تعدي علي رصيف في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي جامعة الامام محمد بن سعود,بلاغ عن تعدي علي رصيف في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي جامعة الامام محمد بن سعود,ملاحظه ميدانيه تعدي علي رصيف في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي جامعة الامام محمد بن سعود,تم رصد تعدي علي رصيف داخل حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي جامعة الامام محمد بن سعود إلى معالجة مشكلة تعدى على رصيف,يحتاج حي جامعه الامام محمد بن سعود الي معالجه مشكله تعدي علي رصيف,جامعة الامام محمد بن سعود,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي طويق,يوجد تعدي علي رصيف في حي طويق,طويق,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي طويق,بلاغ عن تعدي علي رصيف في حي طويق,طويق,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي طويق,ملاحظه ميدانيه تعدي علي رصيف في حي طويق,طويق,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي طويق,تم رصد تعدي علي رصيف داخل حي طويق,طويق,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي طويق إلى معالجة مشكلة تعدى على رصيف,يحتاج حي طويق الي معالجه مشكله تعدي علي رصيف,طويق,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,test
+يوجد تعدى على رصيف في حي الحائر,يوجد تعدي علي رصيف في حي الحاير,الحائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الحائر,بلاغ عن تعدي علي رصيف في حي الحاير,الحائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي الحائر,ملاحظه ميدانيه تعدي علي رصيف في حي الحاير,الحائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الحائر,تم رصد تعدي علي رصيف داخل حي الحاير,الحائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الحائر إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الحاير الي معالجه مشكله تعدي علي رصيف,الحائر,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الحزم,يوجد تعدي علي رصيف في حي الحزم,الحزم,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الحزم,بلاغ عن تعدي علي رصيف في حي الحزم,الحزم,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الحزم,ملاحظه ميدانيه تعدي علي رصيف في حي الحزم,الحزم,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الحزم,تم رصد تعدي علي رصيف داخل حي الحزم,الحزم,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الحزم إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الحزم الي معالجه مشكله تعدي علي رصيف,الحزم,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي المونسية,يوجد تعدي علي رصيف في حي المونسيه,المونسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المونسية,بلاغ عن تعدي علي رصيف في حي المونسيه,المونسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المونسية,ملاحظه ميدانيه تعدي علي رصيف في حي المونسيه,المونسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المونسية,تم رصد تعدي علي رصيف داخل حي المونسيه,المونسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المونسية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المونسيه الي معالجه مشكله تعدي علي رصيف,المونسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العزيزية,يوجد تعدي علي رصيف في حي العزيزيه,العزيزية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي العزيزية,بلاغ عن تعدي علي رصيف في حي العزيزيه,العزيزية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي العزيزية,ملاحظه ميدانيه تعدي علي رصيف في حي العزيزيه,العزيزية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي العزيزية,تم رصد تعدي علي رصيف داخل حي العزيزيه,العزيزية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,test
+يحتاج حي العزيزية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العزيزيه الي معالجه مشكله تعدي علي رصيف,العزيزية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي بدر,يوجد تعدي علي رصيف في حي بدر,بدر,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي بدر,بلاغ عن تعدي علي رصيف في حي بدر,بدر,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي بدر,ملاحظه ميدانيه تعدي علي رصيف في حي بدر,بدر,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي بدر,تم رصد تعدي علي رصيف داخل حي بدر,بدر,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي بدر إلى معالجة مشكلة تعدى على رصيف,يحتاج حي بدر الي معالجه مشكله تعدي علي رصيف,بدر,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,validation
+يوجد تعدى على رصيف في حي الملك سلمان,يوجد تعدي علي رصيف في حي الملك سلمان,الملك سلمان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي الملك سلمان,بلاغ عن تعدي علي رصيف في حي الملك سلمان,الملك سلمان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الملك سلمان,ملاحظه ميدانيه تعدي علي رصيف في حي الملك سلمان,الملك سلمان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي الملك سلمان,تم رصد تعدي علي رصيف داخل حي الملك سلمان,الملك سلمان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الملك سلمان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الملك سلمان الي معالجه مشكله تعدي علي رصيف,الملك سلمان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,test
+يوجد تعدى على رصيف في حي الرفيعة,يوجد تعدي علي رصيف في حي الرفيعه,الرفيعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الرفيعة,بلاغ عن تعدي علي رصيف في حي الرفيعه,الرفيعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الرفيعة,ملاحظه ميدانيه تعدي علي رصيف في حي الرفيعه,الرفيعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي الرفيعة,تم رصد تعدي علي رصيف داخل حي الرفيعه,الرفيعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الرفيعة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الرفيعه الي معالجه مشكله تعدي علي رصيف,الرفيعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الروضة,يوجد تعدي علي رصيف في حي الروضه,الروضة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي الروضة,بلاغ عن تعدي علي رصيف في حي الروضه,الروضة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الروضة,ملاحظه ميدانيه تعدي علي رصيف في حي الروضه,الروضة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الروضة,تم رصد تعدي علي رصيف داخل حي الروضه,الروضة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الروضة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الروضه الي معالجه مشكله تعدي علي رصيف,الروضة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الفلاح,يوجد تعدي علي رصيف في حي الفلاح,الفلاح,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الفلاح,بلاغ عن تعدي علي رصيف في حي الفلاح,الفلاح,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الفلاح,ملاحظه ميدانيه تعدي علي رصيف في حي الفلاح,الفلاح,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الفلاح,تم رصد تعدي علي رصيف داخل حي الفلاح,الفلاح,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,test
+يحتاج حي الفلاح إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الفلاح الي معالجه مشكله تعدي علي رصيف,الفلاح,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي اليمامة,يوجد تعدي علي رصيف في حي اليمامه,اليمامة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي اليمامة,بلاغ عن تعدي علي رصيف في حي اليمامه,اليمامة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي اليمامة,ملاحظه ميدانيه تعدي علي رصيف في حي اليمامه,اليمامة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي اليمامة,تم رصد تعدي علي رصيف داخل حي اليمامه,اليمامة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي اليمامة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي اليمامه الي معالجه مشكله تعدي علي رصيف,اليمامة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الاندلس,يوجد تعدي علي رصيف في حي الاندلس,الاندلس,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي الاندلس,بلاغ عن تعدي علي رصيف في حي الاندلس,الاندلس,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الاندلس,ملاحظه ميدانيه تعدي علي رصيف في حي الاندلس,الاندلس,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الاندلس,تم رصد تعدي علي رصيف داخل حي الاندلس,الاندلس,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الاندلس إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الاندلس الي معالجه مشكله تعدي علي رصيف,الاندلس,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي النفل,يوجد تعدي علي رصيف في حي النفل,النفل,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي النفل,بلاغ عن تعدي علي رصيف في حي النفل,النفل,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي النفل,ملاحظه ميدانيه تعدي علي رصيف في حي النفل,النفل,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي النفل,تم رصد تعدي علي رصيف داخل حي النفل,النفل,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي النفل إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النفل الي معالجه مشكله تعدي علي رصيف,النفل,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي اليرموك,يوجد تعدي علي رصيف في حي اليرموك,اليرموك,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي اليرموك,بلاغ عن تعدي علي رصيف في حي اليرموك,اليرموك,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي اليرموك,ملاحظه ميدانيه تعدي علي رصيف في حي اليرموك,اليرموك,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي اليرموك,تم رصد تعدي علي رصيف داخل حي اليرموك,اليرموك,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي اليرموك إلى معالجة مشكلة تعدى على رصيف,يحتاج حي اليرموك الي معالجه مشكله تعدي علي رصيف,اليرموك,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي المنار,يوجد تعدي علي رصيف في حي المنار,المنار,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي المنار,بلاغ عن تعدي علي رصيف في حي المنار,المنار,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي المنار,ملاحظه ميدانيه تعدي علي رصيف في حي المنار,المنار,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المنار,تم رصد تعدي علي رصيف داخل حي المنار,المنار,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المنار إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المنار الي معالجه مشكله تعدي علي رصيف,المنار,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي الزهراء,يوجد تعدي علي رصيف في حي الزهراء,الزهراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي الزهراء,بلاغ عن تعدي علي رصيف في حي الزهراء,الزهراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الزهراء,ملاحظه ميدانيه تعدي علي رصيف في حي الزهراء,الزهراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الزهراء,تم رصد تعدي علي رصيف داخل حي الزهراء,الزهراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الزهراء إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الزهراء الي معالجه مشكله تعدي علي رصيف,الزهراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الملك عبدالعزيز,يوجد تعدي علي رصيف في حي الملك عبدالعزيز,الملك عبدالعزيز,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الملك عبدالعزيز,بلاغ عن تعدي علي رصيف في حي الملك عبدالعزيز,الملك عبدالعزيز,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الملك عبدالعزيز,ملاحظه ميدانيه تعدي علي رصيف في حي الملك عبدالعزيز,الملك عبدالعزيز,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الملك عبدالعزيز,تم رصد تعدي علي رصيف داخل حي الملك عبدالعزيز,الملك عبدالعزيز,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الملك عبدالعزيز إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الملك عبدالعزيز الي معالجه مشكله تعدي علي رصيف,الملك عبدالعزيز,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي النظيم,يوجد تعدي علي رصيف في حي النظيم,النظيم,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي النظيم,بلاغ عن تعدي علي رصيف في حي النظيم,النظيم,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي النظيم,ملاحظه ميدانيه تعدي علي رصيف في حي النظيم,النظيم,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي النظيم,تم رصد تعدي علي رصيف داخل حي النظيم,النظيم,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي النظيم إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النظيم الي معالجه مشكله تعدي علي رصيف,النظيم,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي جرير,يوجد تعدي علي رصيف في حي جرير,جرير,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي جرير,بلاغ عن تعدي علي رصيف في حي جرير,جرير,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي جرير,ملاحظه ميدانيه تعدي علي رصيف في حي جرير,جرير,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي جرير,تم رصد تعدي علي رصيف داخل حي جرير,جرير,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي جرير إلى معالجة مشكلة تعدى على رصيف,يحتاج حي جرير الي معالجه مشكله تعدي علي رصيف,جرير,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي الازدهار,يوجد تعدي علي رصيف في حي الازدهار,الازدهار,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الازدهار,بلاغ عن تعدي علي رصيف في حي الازدهار,الازدهار,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الازدهار,ملاحظه ميدانيه تعدي علي رصيف في حي الازدهار,الازدهار,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الازدهار,تم رصد تعدي علي رصيف داخل حي الازدهار,الازدهار,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الازدهار إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الازدهار الي معالجه مشكله تعدي علي رصيف,الازدهار,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي القدس,يوجد تعدي علي رصيف في حي القدس,القدس,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي القدس,بلاغ عن تعدي علي رصيف في حي القدس,القدس,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي القدس,ملاحظه ميدانيه تعدي علي رصيف في حي القدس,القدس,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي القدس,تم رصد تعدي علي رصيف داخل حي القدس,القدس,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي القدس إلى معالجة مشكلة تعدى على رصيف,يحتاج حي القدس الي معالجه مشكله تعدي علي رصيف,القدس,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي السليمانية,يوجد تعدي علي رصيف في حي السليمانيه,السليمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي السليمانية,بلاغ عن تعدي علي رصيف في حي السليمانيه,السليمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي السليمانية,ملاحظه ميدانيه تعدي علي رصيف في حي السليمانيه,السليمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي السليمانية,تم رصد تعدي علي رصيف داخل حي السليمانيه,السليمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي السليمانية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي السليمانيه الي معالجه مشكله تعدي علي رصيف,السليمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,validation
+يوجد تعدى على رصيف في حي مطار الملك خالد الدولي,يوجد تعدي علي رصيف في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي مطار الملك خالد الدولي,بلاغ عن تعدي علي رصيف في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي مطار الملك خالد الدولي,ملاحظه ميدانيه تعدي علي رصيف في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي مطار الملك خالد الدولي,تم رصد تعدي علي رصيف داخل حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي مطار الملك خالد الدولي إلى معالجة مشكلة تعدى على رصيف,يحتاج حي مطار الملك خالد الدولي الي معالجه مشكله تعدي علي رصيف,مطار الملك خالد الدولي,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي النخيل,يوجد تعدي علي رصيف في حي النخيل,النخيل,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي النخيل,بلاغ عن تعدي علي رصيف في حي النخيل,النخيل,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي النخيل,ملاحظه ميدانيه تعدي علي رصيف في حي النخيل,النخيل,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي النخيل,تم رصد تعدي علي رصيف داخل حي النخيل,النخيل,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي النخيل إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النخيل الي معالجه مشكله تعدي علي رصيف,النخيل,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي المروج,يوجد تعدي علي رصيف في حي المروج,المروج,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المروج,بلاغ عن تعدي علي رصيف في حي المروج,المروج,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المروج,ملاحظه ميدانيه تعدي علي رصيف في حي المروج,المروج,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المروج,تم رصد تعدي علي رصيف داخل حي المروج,المروج,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المروج إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المروج الي معالجه مشكله تعدي علي رصيف,المروج,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي المناخ,يوجد تعدي علي رصيف في حي المناخ,المناخ,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي المناخ,بلاغ عن تعدي علي رصيف في حي المناخ,المناخ,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي المناخ,ملاحظه ميدانيه تعدي علي رصيف في حي المناخ,المناخ,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المناخ,تم رصد تعدي علي رصيف داخل حي المناخ,المناخ,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المناخ إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المناخ الي معالجه مشكله تعدي علي رصيف,المناخ,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي عريض,يوجد تعدي علي رصيف في حي عريض,عريض,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي عريض,بلاغ عن تعدي علي رصيف في حي عريض,عريض,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي عريض,ملاحظه ميدانيه تعدي علي رصيف في حي عريض,عريض,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي عريض,تم رصد تعدي علي رصيف داخل حي عريض,عريض,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي عريض إلى معالجة مشكلة تعدى على رصيف,يحتاج حي عريض الي معالجه مشكله تعدي علي رصيف,عريض,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الرمال,يوجد تعدي علي رصيف في حي الرمال,الرمال,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي الرمال,بلاغ عن تعدي علي رصيف في حي الرمال,الرمال,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الرمال,ملاحظه ميدانيه تعدي علي رصيف في حي الرمال,الرمال,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الرمال,تم رصد تعدي علي رصيف داخل حي الرمال,الرمال,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الرمال إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الرمال الي معالجه مشكله تعدي علي رصيف,الرمال,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الغدير,يوجد تعدي علي رصيف في حي الغدير,الغدير,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الغدير,بلاغ عن تعدي علي رصيف في حي الغدير,الغدير,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي الغدير,ملاحظه ميدانيه تعدي علي رصيف في حي الغدير,الغدير,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الغدير,تم رصد تعدي علي رصيف داخل حي الغدير,الغدير,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,test
+يحتاج حي الغدير إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الغدير الي معالجه مشكله تعدي علي رصيف,الغدير,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الفيحاء,يوجد تعدي علي رصيف في حي الفيحاء,الفيحاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الفيحاء,بلاغ عن تعدي علي رصيف في حي الفيحاء,الفيحاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الفيحاء,ملاحظه ميدانيه تعدي علي رصيف في حي الفيحاء,الفيحاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الفيحاء,تم رصد تعدي علي رصيف داخل حي الفيحاء,الفيحاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الفيحاء إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الفيحاء الي معالجه مشكله تعدي علي رصيف,الفيحاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي المصيف,يوجد تعدي علي رصيف في حي المصيف,المصيف,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي المصيف,بلاغ عن تعدي علي رصيف في حي المصيف,المصيف,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المصيف,ملاحظه ميدانيه تعدي علي رصيف في حي المصيف,المصيف,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي المصيف,تم رصد تعدي علي رصيف داخل حي المصيف,المصيف,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المصيف إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المصيف الي معالجه مشكله تعدي علي رصيف,المصيف,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الفيصلية,يوجد تعدي علي رصيف في حي الفيصليه,الفيصلية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الفيصلية,بلاغ عن تعدي علي رصيف في حي الفيصليه,الفيصلية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي الفيصلية,ملاحظه ميدانيه تعدي علي رصيف في حي الفيصليه,الفيصلية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الفيصلية,تم رصد تعدي علي رصيف داخل حي الفيصليه,الفيصلية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الفيصلية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الفيصليه الي معالجه مشكله تعدي علي رصيف,الفيصلية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,validation
+يوجد تعدى على رصيف في حي عكاظ,يوجد تعدي علي رصيف في حي عكاظ,عكاظ,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي عكاظ,بلاغ عن تعدي علي رصيف في حي عكاظ,عكاظ,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي عكاظ,ملاحظه ميدانيه تعدي علي رصيف في حي عكاظ,عكاظ,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي عكاظ,تم رصد تعدي علي رصيف داخل حي عكاظ,عكاظ,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي عكاظ إلى معالجة مشكلة تعدى على رصيف,يحتاج حي عكاظ الي معالجه مشكله تعدي علي رصيف,عكاظ,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي ضاحية نمار,يوجد تعدي علي رصيف في حي ضاحيه نمار,ضاحية نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي ضاحية نمار,بلاغ عن تعدي علي رصيف في حي ضاحيه نمار,ضاحية نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي ضاحية نمار,ملاحظه ميدانيه تعدي علي رصيف في حي ضاحيه نمار,ضاحية نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي ضاحية نمار,تم رصد تعدي علي رصيف داخل حي ضاحيه نمار,ضاحية نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,test
+يحتاج حي ضاحية نمار إلى معالجة مشكلة تعدى على رصيف,يحتاج حي ضاحيه نمار الي معالجه مشكله تعدي علي رصيف,ضاحية نمار,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي احد,يوجد تعدي علي رصيف في حي احد,احد,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي احد,بلاغ عن تعدي علي رصيف في حي احد,احد,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي احد,ملاحظه ميدانيه تعدي علي رصيف في حي احد,احد,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي احد,تم رصد تعدي علي رصيف داخل حي احد,احد,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي احد إلى معالجة مشكلة تعدى على رصيف,يحتاج حي احد الي معالجه مشكله تعدي علي رصيف,احد,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي القادسية,يوجد تعدي علي رصيف في حي القادسيه,القادسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي القادسية,بلاغ عن تعدي علي رصيف في حي القادسيه,القادسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي القادسية,ملاحظه ميدانيه تعدي علي رصيف في حي القادسيه,القادسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي القادسية,تم رصد تعدي علي رصيف داخل حي القادسيه,القادسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,test
+يحتاج حي القادسية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي القادسيه الي معالجه مشكله تعدي علي رصيف,القادسية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي السلي,يوجد تعدي علي رصيف في حي السلي,السلي,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي السلي,بلاغ عن تعدي علي رصيف في حي السلي,السلي,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي السلي,ملاحظه ميدانيه تعدي علي رصيف في حي السلي,السلي,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي السلي,تم رصد تعدي علي رصيف داخل حي السلي,السلي,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,test
+يحتاج حي السلي إلى معالجة مشكلة تعدى على رصيف,يحتاج حي السلي الي معالجه مشكله تعدي علي رصيف,السلي,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي خشم العان,يوجد تعدي علي رصيف في حي خشم العان,خشم العان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي خشم العان,بلاغ عن تعدي علي رصيف في حي خشم العان,خشم العان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي خشم العان,ملاحظه ميدانيه تعدي علي رصيف في حي خشم العان,خشم العان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي خشم العان,تم رصد تعدي علي رصيف داخل حي خشم العان,خشم العان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي خشم العان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي خشم العان الي معالجه مشكله تعدي علي رصيف,خشم العان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الخزامى,يوجد تعدي علي رصيف في حي الخزامي,الخزامى,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الخزامى,بلاغ عن تعدي علي رصيف في حي الخزامي,الخزامى,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الخزامى,ملاحظه ميدانيه تعدي علي رصيف في حي الخزامي,الخزامى,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي الخزامى,تم رصد تعدي علي رصيف داخل حي الخزامي,الخزامى,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي الخزامى إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الخزامي الي معالجه مشكله تعدي علي رصيف,الخزامى,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الغنامية,يوجد تعدي علي رصيف في حي الغناميه,الغنامية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي الغنامية,بلاغ عن تعدي علي رصيف في حي الغناميه,الغنامية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي الغنامية,ملاحظه ميدانيه تعدي علي رصيف في حي الغناميه,الغنامية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الغنامية,تم رصد تعدي علي رصيف داخل حي الغناميه,الغنامية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الغنامية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الغناميه الي معالجه مشكله تعدي علي رصيف,الغنامية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العليا,يوجد تعدي علي رصيف في حي العليا,العليا,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي العليا,بلاغ عن تعدي علي رصيف في حي العليا,العليا,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي العليا,ملاحظه ميدانيه تعدي علي رصيف في حي العليا,العليا,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي العليا,تم رصد تعدي علي رصيف داخل حي العليا,العليا,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي العليا إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العليا الي معالجه مشكله تعدي علي رصيف,العليا,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي السويدي,يوجد تعدي علي رصيف في حي السويدي,السويدي,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي السويدي,بلاغ عن تعدي علي رصيف في حي السويدي,السويدي,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي السويدي,ملاحظه ميدانيه تعدي علي رصيف في حي السويدي,السويدي,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي السويدي,تم رصد تعدي علي رصيف داخل حي السويدي,السويدي,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي السويدي إلى معالجة مشكلة تعدى على رصيف,يحتاج حي السويدي الي معالجه مشكله تعدي علي رصيف,السويدي,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي المعذر,يوجد تعدي علي رصيف في حي المعذر,المعذر,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المعذر,بلاغ عن تعدي علي رصيف في حي المعذر,المعذر,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المعذر,ملاحظه ميدانيه تعدي علي رصيف في حي المعذر,المعذر,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المعذر,تم رصد تعدي علي رصيف داخل حي المعذر,المعذر,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المعذر إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المعذر الي معالجه مشكله تعدي علي رصيف,المعذر,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الريان,يوجد تعدي علي رصيف في حي الريان,الريان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الريان,بلاغ عن تعدي علي رصيف في حي الريان,الريان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الريان,ملاحظه ميدانيه تعدي علي رصيف في حي الريان,الريان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الريان,تم رصد تعدي علي رصيف داخل حي الريان,الريان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الريان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الريان الي معالجه مشكله تعدي علي رصيف,الريان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي المنصورة,يوجد تعدي علي رصيف في حي المنصوره,المنصورة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المنصورة,بلاغ عن تعدي علي رصيف في حي المنصوره,المنصورة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي المنصورة,ملاحظه ميدانيه تعدي علي رصيف في حي المنصوره,المنصورة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المنصورة,تم رصد تعدي علي رصيف داخل حي المنصوره,المنصورة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي المنصورة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المنصوره الي معالجه مشكله تعدي علي رصيف,المنصورة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الدار البيضاء,يوجد تعدي علي رصيف في حي الدار البيضاء,الدار البيضاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الدار البيضاء,بلاغ عن تعدي علي رصيف في حي الدار البيضاء,الدار البيضاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الدار البيضاء,ملاحظه ميدانيه تعدي علي رصيف في حي الدار البيضاء,الدار البيضاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الدار البيضاء,تم رصد تعدي علي رصيف داخل حي الدار البيضاء,الدار البيضاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,validation
+يحتاج حي الدار البيضاء إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الدار البيضاء الي معالجه مشكله تعدي علي رصيف,الدار البيضاء,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الرحمانية,يوجد تعدي علي رصيف في حي الرحمانيه,الرحمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الرحمانية,بلاغ عن تعدي علي رصيف في حي الرحمانيه,الرحمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الرحمانية,ملاحظه ميدانيه تعدي علي رصيف في حي الرحمانيه,الرحمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الرحمانية,تم رصد تعدي علي رصيف داخل حي الرحمانيه,الرحمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الرحمانية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الرحمانيه الي معالجه مشكله تعدي علي رصيف,الرحمانية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي عرقة,يوجد تعدي علي رصيف في حي عرقه,عرقة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي عرقة,بلاغ عن تعدي علي رصيف في حي عرقه,عرقة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي عرقة,ملاحظه ميدانيه تعدي علي رصيف في حي عرقه,عرقة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي عرقة,تم رصد تعدي علي رصيف داخل حي عرقه,عرقة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي عرقة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي عرقه الي معالجه مشكله تعدي علي رصيف,عرقة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد تعدى على رصيف في حي الندى,يوجد تعدي علي رصيف في حي الندي,الندى,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الندى,بلاغ عن تعدي علي رصيف في حي الندي,الندى,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الندى,ملاحظه ميدانيه تعدي علي رصيف في حي الندي,الندى,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الندى,تم رصد تعدي علي رصيف داخل حي الندي,الندى,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,test
+يحتاج حي الندى إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الندي الي معالجه مشكله تعدي علي رصيف,الندى,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,validation
+يوجد تعدى على رصيف في حي المروة,يوجد تعدي علي رصيف في حي المروه,المروة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي المروة,بلاغ عن تعدي علي رصيف في حي المروه,المروة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي المروة,ملاحظه ميدانيه تعدي علي رصيف في حي المروه,المروة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المروة,تم رصد تعدي علي رصيف داخل حي المروه,المروة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المروة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المروه الي معالجه مشكله تعدي علي رصيف,المروة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الشفا,يوجد تعدي علي رصيف في حي الشفا,الشفا,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي الشفا,بلاغ عن تعدي علي رصيف في حي الشفا,الشفا,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: تعدى على رصيف في حي الشفا,ملاحظه ميدانيه تعدي علي رصيف في حي الشفا,الشفا,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,test
+تم رصد تعدى على رصيف داخل حي الشفا,تم رصد تعدي علي رصيف داخل حي الشفا,الشفا,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الشفا إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الشفا الي معالجه مشكله تعدي علي رصيف,الشفا,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,test
+يوجد تعدى على رصيف في حي الجزيرة,يوجد تعدي علي رصيف في حي الجزيره,الجزيرة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الجزيرة,بلاغ عن تعدي علي رصيف في حي الجزيره,الجزيرة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الجزيرة,ملاحظه ميدانيه تعدي علي رصيف في حي الجزيره,الجزيرة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي الجزيرة,تم رصد تعدي علي رصيف داخل حي الجزيره,الجزيرة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الجزيرة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الجزيره الي معالجه مشكله تعدي علي رصيف,الجزيرة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,validation
+يوجد تعدى على رصيف في حي الحمراء,يوجد تعدي علي رصيف في حي الحمراء,الحمراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الحمراء,بلاغ عن تعدي علي رصيف في حي الحمراء,الحمراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الحمراء,ملاحظه ميدانيه تعدي علي رصيف في حي الحمراء,الحمراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الحمراء,تم رصد تعدي علي رصيف داخل حي الحمراء,الحمراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي الحمراء إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الحمراء الي معالجه مشكله تعدي علي رصيف,الحمراء,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الخليج,يوجد تعدي علي رصيف في حي الخليج,الخليج,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الخليج,بلاغ عن تعدي علي رصيف في حي الخليج,الخليج,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الخليج,ملاحظه ميدانيه تعدي علي رصيف في حي الخليج,الخليج,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الخليج,تم رصد تعدي علي رصيف داخل حي الخليج,الخليج,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الخليج إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الخليج الي معالجه مشكله تعدي علي رصيف,الخليج,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي ظهرة البديعة,يوجد تعدي علي رصيف في حي ظهره البديعه,ظهرة البديعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي ظهرة البديعة,بلاغ عن تعدي علي رصيف في حي ظهره البديعه,ظهرة البديعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي ظهرة البديعة,ملاحظه ميدانيه تعدي علي رصيف في حي ظهره البديعه,ظهرة البديعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي ظهرة البديعة,تم رصد تعدي علي رصيف داخل حي ظهره البديعه,ظهرة البديعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي ظهرة البديعة إلى معالجة مشكلة تعدى على رصيف,يحتاج حي ظهره البديعه الي معالجه مشكله تعدي علي رصيف,ظهرة البديعة,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الرابية,يوجد تعدي علي رصيف في حي الرابيه,الرابية,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الرابية,بلاغ عن تعدي علي رصيف في حي الرابيه,الرابية,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الرابية,ملاحظه ميدانيه تعدي علي رصيف في حي الرابيه,الرابية,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الرابية,تم رصد تعدي علي رصيف داخل حي الرابيه,الرابية,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الرابية إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الرابيه الي معالجه مشكله تعدي علي رصيف,الرابية,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي العاصمه,يوجد تعدي علي رصيف في حي العاصمه,العاصمه,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,test
+بلاغ عن تعدى على رصيف في حي العاصمه,بلاغ عن تعدي علي رصيف في حي العاصمه,العاصمه,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي العاصمه,ملاحظه ميدانيه تعدي علي رصيف في حي العاصمه,العاصمه,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي العاصمه,تم رصد تعدي علي رصيف داخل حي العاصمه,العاصمه,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,validation
+يحتاج حي العاصمه إلى معالجة مشكلة تعدى على رصيف,يحتاج حي العاصمه الي معالجه مشكله تعدي علي رصيف,العاصمه,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي المرجان,يوجد تعدي علي رصيف في حي المرجان,المرجان,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي المرجان,بلاغ عن تعدي علي رصيف في حي المرجان,المرجان,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي المرجان,ملاحظه ميدانيه تعدي علي رصيف في حي المرجان,المرجان,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي المرجان,تم رصد تعدي علي رصيف داخل حي المرجان,المرجان,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي المرجان إلى معالجة مشكلة تعدى على رصيف,يحتاج حي المرجان الي معالجه مشكله تعدي علي رصيف,المرجان,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي النسيم الغربي,يوجد تعدي علي رصيف في حي النسيم الغربي,النسيم الغربي,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي النسيم الغربي,بلاغ عن تعدي علي رصيف في حي النسيم الغربي,النسيم الغربي,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,test
+ملاحظة ميدانية: تعدى على رصيف في حي النسيم الغربي,ملاحظه ميدانيه تعدي علي رصيف في حي النسيم الغربي,النسيم الغربي,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي النسيم الغربي,تم رصد تعدي علي رصيف داخل حي النسيم الغربي,النسيم الغربي,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي النسيم الغربي إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النسيم الغربي الي معالجه مشكله تعدي علي رصيف,النسيم الغربي,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي النسيم الشرقي,يوجد تعدي علي رصيف في حي النسيم الشرقي,النسيم الشرقي,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي النسيم الشرقي,بلاغ عن تعدي علي رصيف في حي النسيم الشرقي,النسيم الشرقي,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي النسيم الشرقي,ملاحظه ميدانيه تعدي علي رصيف في حي النسيم الشرقي,النسيم الشرقي,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,train
+تم رصد تعدى على رصيف داخل حي النسيم الشرقي,تم رصد تعدي علي رصيف داخل حي النسيم الشرقي,النسيم الشرقي,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي النسيم الشرقي إلى معالجة مشكلة تعدى على رصيف,يحتاج حي النسيم الشرقي الي معالجه مشكله تعدي علي رصيف,النسيم الشرقي,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,train
+يوجد تعدى على رصيف في حي الورود,يوجد تعدي علي رصيف في حي الورود,الورود,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,validation
+بلاغ عن تعدى على رصيف في حي الورود,بلاغ عن تعدي علي رصيف في حي الورود,الورود,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الورود,ملاحظه ميدانيه تعدي علي رصيف في حي الورود,الورود,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الورود,تم رصد تعدي علي رصيف داخل حي الورود,الورود,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,train,train
+يحتاج حي الورود إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الورود الي معالجه مشكله تعدي علي رصيف,الورود,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,train,train
+يوجد تعدى على رصيف في حي الهدا,يوجد تعدي علي رصيف في حي الهدا,الهدا,تعدى على رصيف,Roads,Medium,augmented_ar,template_1,train,train
+بلاغ عن تعدى على رصيف في حي الهدا,بلاغ عن تعدي علي رصيف في حي الهدا,الهدا,تعدى على رصيف,Roads,Medium,augmented_ar,template_2,train,train
+ملاحظة ميدانية: تعدى على رصيف في حي الهدا,ملاحظه ميدانيه تعدي علي رصيف في حي الهدا,الهدا,تعدى على رصيف,Roads,Medium,augmented_ar,template_3,train,validation
+تم رصد تعدى على رصيف داخل حي الهدا,تم رصد تعدي علي رصيف داخل حي الهدا,الهدا,تعدى على رصيف,Roads,Medium,augmented_ar,template_4,validation,train
+يحتاج حي الهدا إلى معالجة مشكلة تعدى على رصيف,يحتاج حي الهدا الي معالجه مشكله تعدي علي رصيف,الهدا,تعدى على رصيف,Roads,Medium,augmented_ar,template_5,test,test
+يوجد بقايا حادث مروري في حي التعاون,يوجد بقايا حادث مروري في حي التعاون,التعاون,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي التعاون,بلاغ عن بقايا حادث مروري في حي التعاون,التعاون,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي التعاون,ملاحظه ميدانيه بقايا حادث مروري في حي التعاون,التعاون,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي التعاون,تم رصد بقايا حادث مروري داخل حي التعاون,التعاون,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي التعاون إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي التعاون الي معالجه مشكله بقايا حادث مروري,التعاون,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي القيروان,يوجد بقايا حادث مروري في حي القيروان,القيروان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي القيروان,بلاغ عن بقايا حادث مروري في حي القيروان,القيروان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي القيروان,ملاحظه ميدانيه بقايا حادث مروري في حي القيروان,القيروان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي القيروان,تم رصد بقايا حادث مروري داخل حي القيروان,القيروان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي القيروان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي القيروان الي معالجه مشكله بقايا حادث مروري,القيروان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي نمار,يوجد بقايا حادث مروري في حي نمار,نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي نمار,بلاغ عن بقايا حادث مروري في حي نمار,نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي نمار,ملاحظه ميدانيه بقايا حادث مروري في حي نمار,نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي نمار,تم رصد بقايا حادث مروري داخل حي نمار,نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,validation
+يحتاج حي نمار إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي نمار الي معالجه مشكله بقايا حادث مروري,نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي ظهرة لبن,يوجد بقايا حادث مروري في حي ظهره لبن,ظهرة لبن,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي ظهرة لبن,بلاغ عن بقايا حادث مروري في حي ظهره لبن,ظهرة لبن,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي ظهرة لبن,ملاحظه ميدانيه بقايا حادث مروري في حي ظهره لبن,ظهرة لبن,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي ظهرة لبن,تم رصد بقايا حادث مروري داخل حي ظهره لبن,ظهرة لبن,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي ظهرة لبن إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي ظهره لبن الي معالجه مشكله بقايا حادث مروري,ظهرة لبن,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي البيان,يوجد بقايا حادث مروري في حي البيان,البيان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي البيان,بلاغ عن بقايا حادث مروري في حي البيان,البيان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي البيان,ملاحظه ميدانيه بقايا حادث مروري في حي البيان,البيان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي البيان,تم رصد بقايا حادث مروري داخل حي البيان,البيان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي البيان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي البيان الي معالجه مشكله بقايا حادث مروري,البيان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي البشائر,يوجد بقايا حادث مروري في حي البشاير,البشائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي البشائر,بلاغ عن بقايا حادث مروري في حي البشاير,البشائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي البشائر,ملاحظه ميدانيه بقايا حادث مروري في حي البشاير,البشائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي البشائر,تم رصد بقايا حادث مروري داخل حي البشاير,البشائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي البشائر إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي البشاير الي معالجه مشكله بقايا حادث مروري,البشائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,test
+يوجد بقايا حادث مروري في حي المهدية,يوجد بقايا حادث مروري في حي المهديه,المهدية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المهدية,بلاغ عن بقايا حادث مروري في حي المهديه,المهدية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المهدية,ملاحظه ميدانيه بقايا حادث مروري في حي المهديه,المهدية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المهدية,تم رصد بقايا حادث مروري داخل حي المهديه,المهدية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,validation
+يحتاج حي المهدية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المهديه الي معالجه مشكله بقايا حادث مروري,المهدية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي العارض,يوجد بقايا حادث مروري في حي العارض,العارض,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي العارض,بلاغ عن بقايا حادث مروري في حي العارض,العارض,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العارض,ملاحظه ميدانيه بقايا حادث مروري في حي العارض,العارض,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي العارض,تم رصد بقايا حادث مروري داخل حي العارض,العارض,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي العارض إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العارض الي معالجه مشكله بقايا حادث مروري,العارض,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العوالى,يوجد بقايا حادث مروري في حي العوالي,العوالى,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي العوالى,بلاغ عن بقايا حادث مروري في حي العوالي,العوالى,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العوالى,ملاحظه ميدانيه بقايا حادث مروري في حي العوالي,العوالى,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي العوالى,تم رصد بقايا حادث مروري داخل حي العوالي,العوالى,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العوالى إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العوالي الي معالجه مشكله بقايا حادث مروري,العوالى,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الياسمين,يوجد بقايا حادث مروري في حي الياسمين,الياسمين,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الياسمين,بلاغ عن بقايا حادث مروري في حي الياسمين,الياسمين,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الياسمين,ملاحظه ميدانيه بقايا حادث مروري في حي الياسمين,الياسمين,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الياسمين,تم رصد بقايا حادث مروري داخل حي الياسمين,الياسمين,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الياسمين إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الياسمين الي معالجه مشكله بقايا حادث مروري,الياسمين,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العريجاء الوسطى,يوجد بقايا حادث مروري في حي العريجاء الوسطي,العريجاء الوسطى,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي العريجاء الوسطى,بلاغ عن بقايا حادث مروري في حي العريجاء الوسطي,العريجاء الوسطى,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العريجاء الوسطى,ملاحظه ميدانيه بقايا حادث مروري في حي العريجاء الوسطي,العريجاء الوسطى,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي العريجاء الوسطى,تم رصد بقايا حادث مروري داخل حي العريجاء الوسطي,العريجاء الوسطى,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,test
+يحتاج حي العريجاء الوسطى إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العريجاء الوسطي الي معالجه مشكله بقايا حادث مروري,العريجاء الوسطى,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المعيزيلة,يوجد بقايا حادث مروري في حي المعيزيله,المعيزيلة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي المعيزيلة,بلاغ عن بقايا حادث مروري في حي المعيزيله,المعيزيلة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المعيزيلة,ملاحظه ميدانيه بقايا حادث مروري في حي المعيزيله,المعيزيلة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المعيزيلة,تم رصد بقايا حادث مروري داخل حي المعيزيله,المعيزيلة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المعيزيلة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المعيزيله الي معالجه مشكله بقايا حادث مروري,المعيزيلة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الملقا,يوجد بقايا حادث مروري في حي الملقا,الملقا,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الملقا,بلاغ عن بقايا حادث مروري في حي الملقا,الملقا,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الملقا,ملاحظه ميدانيه بقايا حادث مروري في حي الملقا,الملقا,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الملقا,تم رصد بقايا حادث مروري داخل حي الملقا,الملقا,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الملقا إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الملقا الي معالجه مشكله بقايا حادث مروري,الملقا,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المصفاة,يوجد بقايا حادث مروري في حي المصفاه,المصفاة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي المصفاة,بلاغ عن بقايا حادث مروري في حي المصفاه,المصفاة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المصفاة,ملاحظه ميدانيه بقايا حادث مروري في حي المصفاه,المصفاة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المصفاة,تم رصد بقايا حادث مروري داخل حي المصفاه,المصفاة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,validation
+يحتاج حي المصفاة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المصفاه الي معالجه مشكله بقايا حادث مروري,المصفاة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الجنادرية,يوجد بقايا حادث مروري في حي الجنادريه,الجنادرية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الجنادرية,بلاغ عن بقايا حادث مروري في حي الجنادريه,الجنادرية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الجنادرية,ملاحظه ميدانيه بقايا حادث مروري في حي الجنادريه,الجنادرية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الجنادرية,تم رصد بقايا حادث مروري داخل حي الجنادريه,الجنادرية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الجنادرية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الجنادريه الي معالجه مشكله بقايا حادث مروري,الجنادرية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي قرطبة,يوجد بقايا حادث مروري في حي قرطبه,قرطبة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي قرطبة,بلاغ عن بقايا حادث مروري في حي قرطبه,قرطبة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي قرطبة,ملاحظه ميدانيه بقايا حادث مروري في حي قرطبه,قرطبة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي قرطبة,تم رصد بقايا حادث مروري داخل حي قرطبه,قرطبة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي قرطبة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي قرطبه الي معالجه مشكله بقايا حادث مروري,قرطبة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي النرجس,يوجد بقايا حادث مروري في حي النرجس,النرجس,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي النرجس,بلاغ عن بقايا حادث مروري في حي النرجس,النرجس,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي النرجس,ملاحظه ميدانيه بقايا حادث مروري في حي النرجس,النرجس,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي النرجس,تم رصد بقايا حادث مروري داخل حي النرجس,النرجس,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي النرجس إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النرجس الي معالجه مشكله بقايا حادث مروري,النرجس,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المربع,يوجد بقايا حادث مروري في حي المربع,المربع,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المربع,بلاغ عن بقايا حادث مروري في حي المربع,المربع,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المربع,ملاحظه ميدانيه بقايا حادث مروري في حي المربع,المربع,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المربع,تم رصد بقايا حادث مروري داخل حي المربع,المربع,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المربع إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المربع الي معالجه مشكله بقايا حادث مروري,المربع,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الصحافة,يوجد بقايا حادث مروري في حي الصحافه,الصحافة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الصحافة,بلاغ عن بقايا حادث مروري في حي الصحافه,الصحافة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي الصحافة,ملاحظه ميدانيه بقايا حادث مروري في حي الصحافه,الصحافة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الصحافة,تم رصد بقايا حادث مروري داخل حي الصحافه,الصحافة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الصحافة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الصحافه الي معالجه مشكله بقايا حادث مروري,الصحافة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,validation
+يوجد بقايا حادث مروري في حي المرسلات,يوجد بقايا حادث مروري في حي المرسلات,المرسلات,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المرسلات,بلاغ عن بقايا حادث مروري في حي المرسلات,المرسلات,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المرسلات,ملاحظه ميدانيه بقايا حادث مروري في حي المرسلات,المرسلات,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي المرسلات,تم رصد بقايا حادث مروري داخل حي المرسلات,المرسلات,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المرسلات إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المرسلات الي معالجه مشكله بقايا حادث مروري,المرسلات,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العقيق,يوجد بقايا حادث مروري في حي العقيق,العقيق,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي العقيق,بلاغ عن بقايا حادث مروري في حي العقيق,العقيق,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العقيق,ملاحظه ميدانيه بقايا حادث مروري في حي العقيق,العقيق,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي العقيق,تم رصد بقايا حادث مروري داخل حي العقيق,العقيق,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العقيق إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العقيق الي معالجه مشكله بقايا حادث مروري,العقيق,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي حطين,يوجد بقايا حادث مروري في حي حطين,حطين,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي حطين,بلاغ عن بقايا حادث مروري في حي حطين,حطين,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي حطين,ملاحظه ميدانيه بقايا حادث مروري في حي حطين,حطين,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي حطين,تم رصد بقايا حادث مروري داخل حي حطين,حطين,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي حطين إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي حطين الي معالجه مشكله بقايا حادث مروري,حطين,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العريجاء الغربية,يوجد بقايا حادث مروري في حي العريجاء الغربيه,العريجاء الغربية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي العريجاء الغربية,بلاغ عن بقايا حادث مروري في حي العريجاء الغربيه,العريجاء الغربية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي العريجاء الغربية,ملاحظه ميدانيه بقايا حادث مروري في حي العريجاء الغربيه,العريجاء الغربية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي العريجاء الغربية,تم رصد بقايا حادث مروري داخل حي العريجاء الغربيه,العريجاء الغربية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العريجاء الغربية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العريجاء الغربيه الي معالجه مشكله بقايا حادث مروري,العريجاء الغربية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي جامعة الامام محمد بن سعود,يوجد بقايا حادث مروري في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي جامعة الامام محمد بن سعود,بلاغ عن بقايا حادث مروري في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي جامعة الامام محمد بن سعود,ملاحظه ميدانيه بقايا حادث مروري في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي جامعة الامام محمد بن سعود,تم رصد بقايا حادث مروري داخل حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي جامعة الامام محمد بن سعود إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي جامعه الامام محمد بن سعود الي معالجه مشكله بقايا حادث مروري,جامعة الامام محمد بن سعود,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي طويق,يوجد بقايا حادث مروري في حي طويق,طويق,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي طويق,بلاغ عن بقايا حادث مروري في حي طويق,طويق,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي طويق,ملاحظه ميدانيه بقايا حادث مروري في حي طويق,طويق,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي طويق,تم رصد بقايا حادث مروري داخل حي طويق,طويق,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي طويق إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي طويق الي معالجه مشكله بقايا حادث مروري,طويق,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الحائر,يوجد بقايا حادث مروري في حي الحاير,الحائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي الحائر,بلاغ عن بقايا حادث مروري في حي الحاير,الحائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الحائر,ملاحظه ميدانيه بقايا حادث مروري في حي الحاير,الحائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الحائر,تم رصد بقايا حادث مروري داخل حي الحاير,الحائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الحائر إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الحاير الي معالجه مشكله بقايا حادث مروري,الحائر,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الحزم,يوجد بقايا حادث مروري في حي الحزم,الحزم,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الحزم,بلاغ عن بقايا حادث مروري في حي الحزم,الحزم,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الحزم,ملاحظه ميدانيه بقايا حادث مروري في حي الحزم,الحزم,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الحزم,تم رصد بقايا حادث مروري داخل حي الحزم,الحزم,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الحزم إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الحزم الي معالجه مشكله بقايا حادث مروري,الحزم,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المونسية,يوجد بقايا حادث مروري في حي المونسيه,المونسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المونسية,بلاغ عن بقايا حادث مروري في حي المونسيه,المونسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المونسية,ملاحظه ميدانيه بقايا حادث مروري في حي المونسيه,المونسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي المونسية,تم رصد بقايا حادث مروري داخل حي المونسيه,المونسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المونسية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المونسيه الي معالجه مشكله بقايا حادث مروري,المونسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العزيزية,يوجد بقايا حادث مروري في حي العزيزيه,العزيزية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي العزيزية,بلاغ عن بقايا حادث مروري في حي العزيزيه,العزيزية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العزيزية,ملاحظه ميدانيه بقايا حادث مروري في حي العزيزيه,العزيزية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي العزيزية,تم رصد بقايا حادث مروري داخل حي العزيزيه,العزيزية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العزيزية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العزيزيه الي معالجه مشكله بقايا حادث مروري,العزيزية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي بدر,يوجد بقايا حادث مروري في حي بدر,بدر,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي بدر,بلاغ عن بقايا حادث مروري في حي بدر,بدر,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي بدر,ملاحظه ميدانيه بقايا حادث مروري في حي بدر,بدر,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي بدر,تم رصد بقايا حادث مروري داخل حي بدر,بدر,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي بدر إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي بدر الي معالجه مشكله بقايا حادث مروري,بدر,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الملك سلمان,يوجد بقايا حادث مروري في حي الملك سلمان,الملك سلمان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي الملك سلمان,بلاغ عن بقايا حادث مروري في حي الملك سلمان,الملك سلمان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الملك سلمان,ملاحظه ميدانيه بقايا حادث مروري في حي الملك سلمان,الملك سلمان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الملك سلمان,تم رصد بقايا حادث مروري داخل حي الملك سلمان,الملك سلمان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,test
+يحتاج حي الملك سلمان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الملك سلمان الي معالجه مشكله بقايا حادث مروري,الملك سلمان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي الرفيعة,يوجد بقايا حادث مروري في حي الرفيعه,الرفيعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الرفيعة,بلاغ عن بقايا حادث مروري في حي الرفيعه,الرفيعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الرفيعة,ملاحظه ميدانيه بقايا حادث مروري في حي الرفيعه,الرفيعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الرفيعة,تم رصد بقايا حادث مروري داخل حي الرفيعه,الرفيعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الرفيعة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الرفيعه الي معالجه مشكله بقايا حادث مروري,الرفيعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي الروضة,يوجد بقايا حادث مروري في حي الروضه,الروضة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الروضة,بلاغ عن بقايا حادث مروري في حي الروضه,الروضة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الروضة,ملاحظه ميدانيه بقايا حادث مروري في حي الروضه,الروضة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الروضة,تم رصد بقايا حادث مروري داخل حي الروضه,الروضة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الروضة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الروضه الي معالجه مشكله بقايا حادث مروري,الروضة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الفلاح,يوجد بقايا حادث مروري في حي الفلاح,الفلاح,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الفلاح,بلاغ عن بقايا حادث مروري في حي الفلاح,الفلاح,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الفلاح,ملاحظه ميدانيه بقايا حادث مروري في حي الفلاح,الفلاح,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الفلاح,تم رصد بقايا حادث مروري داخل حي الفلاح,الفلاح,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الفلاح إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الفلاح الي معالجه مشكله بقايا حادث مروري,الفلاح,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,test
+يوجد بقايا حادث مروري في حي اليمامة,يوجد بقايا حادث مروري في حي اليمامه,اليمامة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي اليمامة,بلاغ عن بقايا حادث مروري في حي اليمامه,اليمامة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي اليمامة,ملاحظه ميدانيه بقايا حادث مروري في حي اليمامه,اليمامة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي اليمامة,تم رصد بقايا حادث مروري داخل حي اليمامه,اليمامة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي اليمامة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي اليمامه الي معالجه مشكله بقايا حادث مروري,اليمامة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الاندلس,يوجد بقايا حادث مروري في حي الاندلس,الاندلس,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الاندلس,بلاغ عن بقايا حادث مروري في حي الاندلس,الاندلس,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الاندلس,ملاحظه ميدانيه بقايا حادث مروري في حي الاندلس,الاندلس,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الاندلس,تم رصد بقايا حادث مروري داخل حي الاندلس,الاندلس,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الاندلس إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الاندلس الي معالجه مشكله بقايا حادث مروري,الاندلس,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي النفل,يوجد بقايا حادث مروري في حي النفل,النفل,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي النفل,بلاغ عن بقايا حادث مروري في حي النفل,النفل,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي النفل,ملاحظه ميدانيه بقايا حادث مروري في حي النفل,النفل,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي النفل,تم رصد بقايا حادث مروري داخل حي النفل,النفل,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,validation
+يحتاج حي النفل إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النفل الي معالجه مشكله بقايا حادث مروري,النفل,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي اليرموك,يوجد بقايا حادث مروري في حي اليرموك,اليرموك,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي اليرموك,بلاغ عن بقايا حادث مروري في حي اليرموك,اليرموك,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي اليرموك,ملاحظه ميدانيه بقايا حادث مروري في حي اليرموك,اليرموك,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي اليرموك,تم رصد بقايا حادث مروري داخل حي اليرموك,اليرموك,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي اليرموك إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي اليرموك الي معالجه مشكله بقايا حادث مروري,اليرموك,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي المنار,يوجد بقايا حادث مروري في حي المنار,المنار,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المنار,بلاغ عن بقايا حادث مروري في حي المنار,المنار,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي المنار,ملاحظه ميدانيه بقايا حادث مروري في حي المنار,المنار,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المنار,تم رصد بقايا حادث مروري داخل حي المنار,المنار,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي المنار إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المنار الي معالجه مشكله بقايا حادث مروري,المنار,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,validation
+يوجد بقايا حادث مروري في حي الزهراء,يوجد بقايا حادث مروري في حي الزهراء,الزهراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الزهراء,بلاغ عن بقايا حادث مروري في حي الزهراء,الزهراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الزهراء,ملاحظه ميدانيه بقايا حادث مروري في حي الزهراء,الزهراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الزهراء,تم رصد بقايا حادث مروري داخل حي الزهراء,الزهراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الزهراء إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الزهراء الي معالجه مشكله بقايا حادث مروري,الزهراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الملك عبدالعزيز,يوجد بقايا حادث مروري في حي الملك عبدالعزيز,الملك عبدالعزيز,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الملك عبدالعزيز,بلاغ عن بقايا حادث مروري في حي الملك عبدالعزيز,الملك عبدالعزيز,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الملك عبدالعزيز,ملاحظه ميدانيه بقايا حادث مروري في حي الملك عبدالعزيز,الملك عبدالعزيز,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الملك عبدالعزيز,تم رصد بقايا حادث مروري داخل حي الملك عبدالعزيز,الملك عبدالعزيز,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الملك عبدالعزيز إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الملك عبدالعزيز الي معالجه مشكله بقايا حادث مروري,الملك عبدالعزيز,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي النظيم,يوجد بقايا حادث مروري في حي النظيم,النظيم,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي النظيم,بلاغ عن بقايا حادث مروري في حي النظيم,النظيم,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي النظيم,ملاحظه ميدانيه بقايا حادث مروري في حي النظيم,النظيم,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي النظيم,تم رصد بقايا حادث مروري داخل حي النظيم,النظيم,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي النظيم إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النظيم الي معالجه مشكله بقايا حادث مروري,النظيم,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي جرير,يوجد بقايا حادث مروري في حي جرير,جرير,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي جرير,بلاغ عن بقايا حادث مروري في حي جرير,جرير,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي جرير,ملاحظه ميدانيه بقايا حادث مروري في حي جرير,جرير,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي جرير,تم رصد بقايا حادث مروري داخل حي جرير,جرير,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,test
+يحتاج حي جرير إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي جرير الي معالجه مشكله بقايا حادث مروري,جرير,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الازدهار,يوجد بقايا حادث مروري في حي الازدهار,الازدهار,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الازدهار,بلاغ عن بقايا حادث مروري في حي الازدهار,الازدهار,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الازدهار,ملاحظه ميدانيه بقايا حادث مروري في حي الازدهار,الازدهار,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي الازدهار,تم رصد بقايا حادث مروري داخل حي الازدهار,الازدهار,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الازدهار إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الازدهار الي معالجه مشكله بقايا حادث مروري,الازدهار,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي القدس,يوجد بقايا حادث مروري في حي القدس,القدس,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي القدس,بلاغ عن بقايا حادث مروري في حي القدس,القدس,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي القدس,ملاحظه ميدانيه بقايا حادث مروري في حي القدس,القدس,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي القدس,تم رصد بقايا حادث مروري داخل حي القدس,القدس,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي القدس إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي القدس الي معالجه مشكله بقايا حادث مروري,القدس,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي السليمانية,يوجد بقايا حادث مروري في حي السليمانيه,السليمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي السليمانية,بلاغ عن بقايا حادث مروري في حي السليمانيه,السليمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي السليمانية,ملاحظه ميدانيه بقايا حادث مروري في حي السليمانيه,السليمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي السليمانية,تم رصد بقايا حادث مروري داخل حي السليمانيه,السليمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,validation
+يحتاج حي السليمانية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي السليمانيه الي معالجه مشكله بقايا حادث مروري,السليمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي مطار الملك خالد الدولي,يوجد بقايا حادث مروري في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي مطار الملك خالد الدولي,بلاغ عن بقايا حادث مروري في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي مطار الملك خالد الدولي,ملاحظه ميدانيه بقايا حادث مروري في حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي مطار الملك خالد الدولي,تم رصد بقايا حادث مروري داخل حي مطار الملك خالد الدولي,مطار الملك خالد الدولي,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي مطار الملك خالد الدولي إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي مطار الملك خالد الدولي الي معالجه مشكله بقايا حادث مروري,مطار الملك خالد الدولي,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي النخيل,يوجد بقايا حادث مروري في حي النخيل,النخيل,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي النخيل,بلاغ عن بقايا حادث مروري في حي النخيل,النخيل,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي النخيل,ملاحظه ميدانيه بقايا حادث مروري في حي النخيل,النخيل,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي النخيل,تم رصد بقايا حادث مروري داخل حي النخيل,النخيل,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي النخيل إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النخيل الي معالجه مشكله بقايا حادث مروري,النخيل,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,test
+يوجد بقايا حادث مروري في حي المروج,يوجد بقايا حادث مروري في حي المروج,المروج,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المروج,بلاغ عن بقايا حادث مروري في حي المروج,المروج,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المروج,ملاحظه ميدانيه بقايا حادث مروري في حي المروج,المروج,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المروج,تم رصد بقايا حادث مروري داخل حي المروج,المروج,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي المروج إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المروج الي معالجه مشكله بقايا حادث مروري,المروج,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المناخ,يوجد بقايا حادث مروري في حي المناخ,المناخ,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المناخ,بلاغ عن بقايا حادث مروري في حي المناخ,المناخ,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي المناخ,ملاحظه ميدانيه بقايا حادث مروري في حي المناخ,المناخ,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المناخ,تم رصد بقايا حادث مروري داخل حي المناخ,المناخ,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي المناخ إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المناخ الي معالجه مشكله بقايا حادث مروري,المناخ,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي عريض,يوجد بقايا حادث مروري في حي عريض,عريض,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي عريض,بلاغ عن بقايا حادث مروري في حي عريض,عريض,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي عريض,ملاحظه ميدانيه بقايا حادث مروري في حي عريض,عريض,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي عريض,تم رصد بقايا حادث مروري داخل حي عريض,عريض,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي عريض إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي عريض الي معالجه مشكله بقايا حادث مروري,عريض,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي الرمال,يوجد بقايا حادث مروري في حي الرمال,الرمال,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الرمال,بلاغ عن بقايا حادث مروري في حي الرمال,الرمال,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي الرمال,ملاحظه ميدانيه بقايا حادث مروري في حي الرمال,الرمال,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الرمال,تم رصد بقايا حادث مروري داخل حي الرمال,الرمال,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,validation
+يحتاج حي الرمال إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الرمال الي معالجه مشكله بقايا حادث مروري,الرمال,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الغدير,يوجد بقايا حادث مروري في حي الغدير,الغدير,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الغدير,بلاغ عن بقايا حادث مروري في حي الغدير,الغدير,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الغدير,ملاحظه ميدانيه بقايا حادث مروري في حي الغدير,الغدير,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الغدير,تم رصد بقايا حادث مروري داخل حي الغدير,الغدير,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الغدير إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الغدير الي معالجه مشكله بقايا حادث مروري,الغدير,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الفيحاء,يوجد بقايا حادث مروري في حي الفيحاء,الفيحاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الفيحاء,بلاغ عن بقايا حادث مروري في حي الفيحاء,الفيحاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الفيحاء,ملاحظه ميدانيه بقايا حادث مروري في حي الفيحاء,الفيحاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الفيحاء,تم رصد بقايا حادث مروري داخل حي الفيحاء,الفيحاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الفيحاء إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الفيحاء الي معالجه مشكله بقايا حادث مروري,الفيحاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي المصيف,يوجد بقايا حادث مروري في حي المصيف,المصيف,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المصيف,بلاغ عن بقايا حادث مروري في حي المصيف,المصيف,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المصيف,ملاحظه ميدانيه بقايا حادث مروري في حي المصيف,المصيف,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي المصيف,تم رصد بقايا حادث مروري داخل حي المصيف,المصيف,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي المصيف إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المصيف الي معالجه مشكله بقايا حادث مروري,المصيف,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الفيصلية,يوجد بقايا حادث مروري في حي الفيصليه,الفيصلية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الفيصلية,بلاغ عن بقايا حادث مروري في حي الفيصليه,الفيصلية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الفيصلية,ملاحظه ميدانيه بقايا حادث مروري في حي الفيصليه,الفيصلية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الفيصلية,تم رصد بقايا حادث مروري داخل حي الفيصليه,الفيصلية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الفيصلية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الفيصليه الي معالجه مشكله بقايا حادث مروري,الفيصلية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي عكاظ,يوجد بقايا حادث مروري في حي عكاظ,عكاظ,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي عكاظ,بلاغ عن بقايا حادث مروري في حي عكاظ,عكاظ,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي عكاظ,ملاحظه ميدانيه بقايا حادث مروري في حي عكاظ,عكاظ,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي عكاظ,تم رصد بقايا حادث مروري داخل حي عكاظ,عكاظ,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي عكاظ إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي عكاظ الي معالجه مشكله بقايا حادث مروري,عكاظ,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,validation
+يوجد بقايا حادث مروري في حي ضاحية نمار,يوجد بقايا حادث مروري في حي ضاحيه نمار,ضاحية نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي ضاحية نمار,بلاغ عن بقايا حادث مروري في حي ضاحيه نمار,ضاحية نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي ضاحية نمار,ملاحظه ميدانيه بقايا حادث مروري في حي ضاحيه نمار,ضاحية نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي ضاحية نمار,تم رصد بقايا حادث مروري داخل حي ضاحيه نمار,ضاحية نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي ضاحية نمار إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي ضاحيه نمار الي معالجه مشكله بقايا حادث مروري,ضاحية نمار,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي احد,يوجد بقايا حادث مروري في حي احد,احد,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي احد,بلاغ عن بقايا حادث مروري في حي احد,احد,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي احد,ملاحظه ميدانيه بقايا حادث مروري في حي احد,احد,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي احد,تم رصد بقايا حادث مروري داخل حي احد,احد,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,validation
+يحتاج حي احد إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي احد الي معالجه مشكله بقايا حادث مروري,احد,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي القادسية,يوجد بقايا حادث مروري في حي القادسيه,القادسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي القادسية,بلاغ عن بقايا حادث مروري في حي القادسيه,القادسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي القادسية,ملاحظه ميدانيه بقايا حادث مروري في حي القادسيه,القادسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي القادسية,تم رصد بقايا حادث مروري داخل حي القادسيه,القادسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي القادسية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي القادسيه الي معالجه مشكله بقايا حادث مروري,القادسية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي السلي,يوجد بقايا حادث مروري في حي السلي,السلي,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي السلي,بلاغ عن بقايا حادث مروري في حي السلي,السلي,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي السلي,ملاحظه ميدانيه بقايا حادث مروري في حي السلي,السلي,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي السلي,تم رصد بقايا حادث مروري داخل حي السلي,السلي,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي السلي إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي السلي الي معالجه مشكله بقايا حادث مروري,السلي,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي خشم العان,يوجد بقايا حادث مروري في حي خشم العان,خشم العان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي خشم العان,بلاغ عن بقايا حادث مروري في حي خشم العان,خشم العان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي خشم العان,ملاحظه ميدانيه بقايا حادث مروري في حي خشم العان,خشم العان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي خشم العان,تم رصد بقايا حادث مروري داخل حي خشم العان,خشم العان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي خشم العان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي خشم العان الي معالجه مشكله بقايا حادث مروري,خشم العان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الخزامى,يوجد بقايا حادث مروري في حي الخزامي,الخزامى,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الخزامى,بلاغ عن بقايا حادث مروري في حي الخزامي,الخزامى,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الخزامى,ملاحظه ميدانيه بقايا حادث مروري في حي الخزامي,الخزامى,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,test
+تم رصد بقايا حادث مروري داخل حي الخزامى,تم رصد بقايا حادث مروري داخل حي الخزامي,الخزامى,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الخزامى إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الخزامي الي معالجه مشكله بقايا حادث مروري,الخزامى,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الغنامية,يوجد بقايا حادث مروري في حي الغناميه,الغنامية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الغنامية,بلاغ عن بقايا حادث مروري في حي الغناميه,الغنامية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي الغنامية,ملاحظه ميدانيه بقايا حادث مروري في حي الغناميه,الغنامية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الغنامية,تم رصد بقايا حادث مروري داخل حي الغناميه,الغنامية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي الغنامية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الغناميه الي معالجه مشكله بقايا حادث مروري,الغنامية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العليا,يوجد بقايا حادث مروري في حي العليا,العليا,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي العليا,بلاغ عن بقايا حادث مروري في حي العليا,العليا,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العليا,ملاحظه ميدانيه بقايا حادث مروري في حي العليا,العليا,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي العليا,تم رصد بقايا حادث مروري داخل حي العليا,العليا,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العليا إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العليا الي معالجه مشكله بقايا حادث مروري,العليا,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي السويدي,يوجد بقايا حادث مروري في حي السويدي,السويدي,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي السويدي,بلاغ عن بقايا حادث مروري في حي السويدي,السويدي,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي السويدي,ملاحظه ميدانيه بقايا حادث مروري في حي السويدي,السويدي,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي السويدي,تم رصد بقايا حادث مروري داخل حي السويدي,السويدي,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي السويدي إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي السويدي الي معالجه مشكله بقايا حادث مروري,السويدي,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي المعذر,يوجد بقايا حادث مروري في حي المعذر,المعذر,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي المعذر,بلاغ عن بقايا حادث مروري في حي المعذر,المعذر,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المعذر,ملاحظه ميدانيه بقايا حادث مروري في حي المعذر,المعذر,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المعذر,تم رصد بقايا حادث مروري داخل حي المعذر,المعذر,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي المعذر إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المعذر الي معالجه مشكله بقايا حادث مروري,المعذر,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي الريان,يوجد بقايا حادث مروري في حي الريان,الريان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الريان,بلاغ عن بقايا حادث مروري في حي الريان,الريان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الريان,ملاحظه ميدانيه بقايا حادث مروري في حي الريان,الريان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي الريان,تم رصد بقايا حادث مروري داخل حي الريان,الريان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,validation
+يحتاج حي الريان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الريان الي معالجه مشكله بقايا حادث مروري,الريان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي المنصورة,يوجد بقايا حادث مروري في حي المنصوره,المنصورة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي المنصورة,بلاغ عن بقايا حادث مروري في حي المنصوره,المنصورة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المنصورة,ملاحظه ميدانيه بقايا حادث مروري في حي المنصوره,المنصورة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المنصورة,تم رصد بقايا حادث مروري داخل حي المنصوره,المنصورة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي المنصورة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المنصوره الي معالجه مشكله بقايا حادث مروري,المنصورة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الدار البيضاء,يوجد بقايا حادث مروري في حي الدار البيضاء,الدار البيضاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الدار البيضاء,بلاغ عن بقايا حادث مروري في حي الدار البيضاء,الدار البيضاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الدار البيضاء,ملاحظه ميدانيه بقايا حادث مروري في حي الدار البيضاء,الدار البيضاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الدار البيضاء,تم رصد بقايا حادث مروري داخل حي الدار البيضاء,الدار البيضاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الدار البيضاء إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الدار البيضاء الي معالجه مشكله بقايا حادث مروري,الدار البيضاء,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الرحمانية,يوجد بقايا حادث مروري في حي الرحمانيه,الرحمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الرحمانية,بلاغ عن بقايا حادث مروري في حي الرحمانيه,الرحمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي الرحمانية,ملاحظه ميدانيه بقايا حادث مروري في حي الرحمانيه,الرحمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الرحمانية,تم رصد بقايا حادث مروري داخل حي الرحمانيه,الرحمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الرحمانية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الرحمانيه الي معالجه مشكله بقايا حادث مروري,الرحمانية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,test
+يوجد بقايا حادث مروري في حي عرقة,يوجد بقايا حادث مروري في حي عرقه,عرقة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي عرقة,بلاغ عن بقايا حادث مروري في حي عرقه,عرقة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي عرقة,ملاحظه ميدانيه بقايا حادث مروري في حي عرقه,عرقة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي عرقة,تم رصد بقايا حادث مروري داخل حي عرقه,عرقة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي عرقة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي عرقه الي معالجه مشكله بقايا حادث مروري,عرقة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي الندى,يوجد بقايا حادث مروري في حي الندي,الندى,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الندى,بلاغ عن بقايا حادث مروري في حي الندي,الندى,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الندى,ملاحظه ميدانيه بقايا حادث مروري في حي الندي,الندى,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الندى,تم رصد بقايا حادث مروري داخل حي الندي,الندى,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الندى إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الندي الي معالجه مشكله بقايا حادث مروري,الندى,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,validation
+يوجد بقايا حادث مروري في حي المروة,يوجد بقايا حادث مروري في حي المروه,المروة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المروة,بلاغ عن بقايا حادث مروري في حي المروه,المروة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي المروة,ملاحظه ميدانيه بقايا حادث مروري في حي المروه,المروة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المروة,تم رصد بقايا حادث مروري داخل حي المروه,المروة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المروة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المروه الي معالجه مشكله بقايا حادث مروري,المروة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي الشفا,يوجد بقايا حادث مروري في حي الشفا,الشفا,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الشفا,بلاغ عن بقايا حادث مروري في حي الشفا,الشفا,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي الشفا,ملاحظه ميدانيه بقايا حادث مروري في حي الشفا,الشفا,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الشفا,تم رصد بقايا حادث مروري داخل حي الشفا,الشفا,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الشفا إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الشفا الي معالجه مشكله بقايا حادث مروري,الشفا,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الجزيرة,يوجد بقايا حادث مروري في حي الجزيره,الجزيرة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الجزيرة,بلاغ عن بقايا حادث مروري في حي الجزيره,الجزيرة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الجزيرة,ملاحظه ميدانيه بقايا حادث مروري في حي الجزيره,الجزيرة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الجزيرة,تم رصد بقايا حادث مروري داخل حي الجزيره,الجزيرة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي الجزيرة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الجزيره الي معالجه مشكله بقايا حادث مروري,الجزيرة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,test
+يوجد بقايا حادث مروري في حي الحمراء,يوجد بقايا حادث مروري في حي الحمراء,الحمراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الحمراء,بلاغ عن بقايا حادث مروري في حي الحمراء,الحمراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الحمراء,ملاحظه ميدانيه بقايا حادث مروري في حي الحمراء,الحمراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الحمراء,تم رصد بقايا حادث مروري داخل حي الحمراء,الحمراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الحمراء إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الحمراء الي معالجه مشكله بقايا حادث مروري,الحمراء,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,validation
+يوجد بقايا حادث مروري في حي الخليج,يوجد بقايا حادث مروري في حي الخليج,الخليج,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الخليج,بلاغ عن بقايا حادث مروري في حي الخليج,الخليج,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الخليج,ملاحظه ميدانيه بقايا حادث مروري في حي الخليج,الخليج,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي الخليج,تم رصد بقايا حادث مروري داخل حي الخليج,الخليج,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,validation
+يحتاج حي الخليج إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الخليج الي معالجه مشكله بقايا حادث مروري,الخليج,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,validation
+يوجد بقايا حادث مروري في حي ظهرة البديعة,يوجد بقايا حادث مروري في حي ظهره البديعه,ظهرة البديعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي ظهرة البديعة,بلاغ عن بقايا حادث مروري في حي ظهره البديعه,ظهرة البديعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي ظهرة البديعة,ملاحظه ميدانيه بقايا حادث مروري في حي ظهره البديعه,ظهرة البديعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي ظهرة البديعة,تم رصد بقايا حادث مروري داخل حي ظهره البديعه,ظهرة البديعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي ظهرة البديعة إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي ظهره البديعه الي معالجه مشكله بقايا حادث مروري,ظهرة البديعة,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الرابية,يوجد بقايا حادث مروري في حي الرابيه,الرابية,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,validation
+بلاغ عن بقايا حادث مروري في حي الرابية,بلاغ عن بقايا حادث مروري في حي الرابيه,الرابية,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الرابية,ملاحظه ميدانيه بقايا حادث مروري في حي الرابيه,الرابية,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,validation
+تم رصد بقايا حادث مروري داخل حي الرابية,تم رصد بقايا حادث مروري داخل حي الرابيه,الرابية,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,test
+يحتاج حي الرابية إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الرابيه الي معالجه مشكله بقايا حادث مروري,الرابية,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي العاصمه,يوجد بقايا حادث مروري في حي العاصمه,العاصمه,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي العاصمه,بلاغ عن بقايا حادث مروري في حي العاصمه,العاصمه,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي العاصمه,ملاحظه ميدانيه بقايا حادث مروري في حي العاصمه,العاصمه,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي العاصمه,تم رصد بقايا حادث مروري داخل حي العاصمه,العاصمه,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي العاصمه إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي العاصمه الي معالجه مشكله بقايا حادث مروري,العاصمه,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي المرجان,يوجد بقايا حادث مروري في حي المرجان,المرجان,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي المرجان,بلاغ عن بقايا حادث مروري في حي المرجان,المرجان,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: بقايا حادث مروري في حي المرجان,ملاحظه ميدانيه بقايا حادث مروري في حي المرجان,المرجان,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي المرجان,تم رصد بقايا حادث مروري داخل حي المرجان,المرجان,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي المرجان إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي المرجان الي معالجه مشكله بقايا حادث مروري,المرجان,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي النسيم الغربي,يوجد بقايا حادث مروري في حي النسيم الغربي,النسيم الغربي,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي النسيم الغربي,بلاغ عن بقايا حادث مروري في حي النسيم الغربي,النسيم الغربي,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي النسيم الغربي,ملاحظه ميدانيه بقايا حادث مروري في حي النسيم الغربي,النسيم الغربي,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي النسيم الغربي,تم رصد بقايا حادث مروري داخل حي النسيم الغربي,النسيم الغربي,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,validation
+يحتاج حي النسيم الغربي إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النسيم الغربي الي معالجه مشكله بقايا حادث مروري,النسيم الغربي,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي النسيم الشرقي,يوجد بقايا حادث مروري في حي النسيم الشرقي,النسيم الشرقي,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,test
+بلاغ عن بقايا حادث مروري في حي النسيم الشرقي,بلاغ عن بقايا حادث مروري في حي النسيم الشرقي,النسيم الشرقي,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي النسيم الشرقي,ملاحظه ميدانيه بقايا حادث مروري في حي النسيم الشرقي,النسيم الشرقي,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي النسيم الشرقي,تم رصد بقايا حادث مروري داخل حي النسيم الشرقي,النسيم الشرقي,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي النسيم الشرقي إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي النسيم الشرقي الي معالجه مشكله بقايا حادث مروري,النسيم الشرقي,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد بقايا حادث مروري في حي الورود,يوجد بقايا حادث مروري في حي الورود,الورود,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الورود,بلاغ عن بقايا حادث مروري في حي الورود,الورود,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,train
+ملاحظة ميدانية: بقايا حادث مروري في حي الورود,ملاحظه ميدانيه بقايا حادث مروري في حي الورود,الورود,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الورود,تم رصد بقايا حادث مروري داخل حي الورود,الورود,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,train,train
+يحتاج حي الورود إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الورود الي معالجه مشكله بقايا حادث مروري,الورود,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,train,train
+يوجد بقايا حادث مروري في حي الهدا,يوجد بقايا حادث مروري في حي الهدا,الهدا,بقايا حادث مروري,Traffic,High,augmented_ar,template_1,train,train
+بلاغ عن بقايا حادث مروري في حي الهدا,بلاغ عن بقايا حادث مروري في حي الهدا,الهدا,بقايا حادث مروري,Traffic,High,augmented_ar,template_2,train,test
+ملاحظة ميدانية: بقايا حادث مروري في حي الهدا,ملاحظه ميدانيه بقايا حادث مروري في حي الهدا,الهدا,بقايا حادث مروري,Traffic,High,augmented_ar,template_3,train,train
+تم رصد بقايا حادث مروري داخل حي الهدا,تم رصد بقايا حادث مروري داخل حي الهدا,الهدا,بقايا حادث مروري,Traffic,High,augmented_ar,template_4,validation,train
+يحتاج حي الهدا إلى معالجة مشكلة بقايا حادث مروري,يحتاج حي الهدا الي معالجه مشكله بقايا حادث مروري,الهدا,بقايا حادث مروري,Traffic,High,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي التعاون,يوجد ملاحظات منشاه تجاريه في حي التعاون,التعاون,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي التعاون,بلاغ عن ملاحظات منشاه تجاريه في حي التعاون,التعاون,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي التعاون,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي التعاون,التعاون,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي التعاون,تم رصد ملاحظات منشاه تجاريه داخل حي التعاون,التعاون,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي التعاون إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي التعاون الي معالجه مشكله ملاحظات منشاه تجاريه,التعاون,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي القيروان,يوجد ملاحظات منشاه تجاريه في حي القيروان,القيروان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي القيروان,بلاغ عن ملاحظات منشاه تجاريه في حي القيروان,القيروان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي القيروان,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي القيروان,القيروان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,validation
+تم رصد ملاحظات منشأه تجارية داخل حي القيروان,تم رصد ملاحظات منشاه تجاريه داخل حي القيروان,القيروان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,test
+يحتاج حي القيروان إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي القيروان الي معالجه مشكله ملاحظات منشاه تجاريه,القيروان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي نمار,يوجد ملاحظات منشاه تجاريه في حي نمار,نمار,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي نمار,بلاغ عن ملاحظات منشاه تجاريه في حي نمار,نمار,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي نمار,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي نمار,نمار,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي نمار,تم رصد ملاحظات منشاه تجاريه داخل حي نمار,نمار,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي نمار إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي نمار الي معالجه مشكله ملاحظات منشاه تجاريه,نمار,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,validation
+يوجد ملاحظات منشأه تجارية في حي ظهرة لبن,يوجد ملاحظات منشاه تجاريه في حي ظهره لبن,ظهرة لبن,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي ظهرة لبن,بلاغ عن ملاحظات منشاه تجاريه في حي ظهره لبن,ظهرة لبن,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي ظهرة لبن,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي ظهره لبن,ظهرة لبن,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,test
+تم رصد ملاحظات منشأه تجارية داخل حي ظهرة لبن,تم رصد ملاحظات منشاه تجاريه داخل حي ظهره لبن,ظهرة لبن,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي ظهرة لبن إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي ظهره لبن الي معالجه مشكله ملاحظات منشاه تجاريه,ظهرة لبن,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي البيان,يوجد ملاحظات منشاه تجاريه في حي البيان,البيان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,test
+بلاغ عن ملاحظات منشأه تجارية في حي البيان,بلاغ عن ملاحظات منشاه تجاريه في حي البيان,البيان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,test
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي البيان,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي البيان,البيان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي البيان,تم رصد ملاحظات منشاه تجاريه داخل حي البيان,البيان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي البيان إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي البيان الي معالجه مشكله ملاحظات منشاه تجاريه,البيان,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي البشائر,يوجد ملاحظات منشاه تجاريه في حي البشاير,البشائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي البشائر,بلاغ عن ملاحظات منشاه تجاريه في حي البشاير,البشائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي البشائر,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي البشاير,البشائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي البشائر,تم رصد ملاحظات منشاه تجاريه داخل حي البشاير,البشائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي البشائر إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي البشاير الي معالجه مشكله ملاحظات منشاه تجاريه,البشائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي المهدية,يوجد ملاحظات منشاه تجاريه في حي المهديه,المهدية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المهدية,بلاغ عن ملاحظات منشاه تجاريه في حي المهديه,المهدية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المهدية,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المهديه,المهدية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي المهدية,تم رصد ملاحظات منشاه تجاريه داخل حي المهديه,المهدية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,train
+يحتاج حي المهدية إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المهديه الي معالجه مشكله ملاحظات منشاه تجاريه,المهدية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,test
+يوجد ملاحظات منشأه تجارية في حي العارض,يوجد ملاحظات منشاه تجاريه في حي العارض,العارض,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي العارض,بلاغ عن ملاحظات منشاه تجاريه في حي العارض,العارض,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي العارض,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي العارض,العارض,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي العارض,تم رصد ملاحظات منشاه تجاريه داخل حي العارض,العارض,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي العارض إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي العارض الي معالجه مشكله ملاحظات منشاه تجاريه,العارض,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,test
+يوجد ملاحظات منشأه تجارية في حي العوالى,يوجد ملاحظات منشاه تجاريه في حي العوالي,العوالى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي العوالى,بلاغ عن ملاحظات منشاه تجاريه في حي العوالي,العوالى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي العوالى,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي العوالي,العوالى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي العوالى,تم رصد ملاحظات منشاه تجاريه داخل حي العوالي,العوالى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,validation
+يحتاج حي العوالى إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي العوالي الي معالجه مشكله ملاحظات منشاه تجاريه,العوالى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي الياسمين,يوجد ملاحظات منشاه تجاريه في حي الياسمين,الياسمين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي الياسمين,بلاغ عن ملاحظات منشاه تجاريه في حي الياسمين,الياسمين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الياسمين,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الياسمين,الياسمين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,validation
+تم رصد ملاحظات منشأه تجارية داخل حي الياسمين,تم رصد ملاحظات منشاه تجاريه داخل حي الياسمين,الياسمين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,test
+يحتاج حي الياسمين إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الياسمين الي معالجه مشكله ملاحظات منشاه تجاريه,الياسمين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,validation
+يوجد ملاحظات منشأه تجارية في حي العريجاء الوسطى,يوجد ملاحظات منشاه تجاريه في حي العريجاء الوسطي,العريجاء الوسطى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,test
+بلاغ عن ملاحظات منشأه تجارية في حي العريجاء الوسطى,بلاغ عن ملاحظات منشاه تجاريه في حي العريجاء الوسطي,العريجاء الوسطى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي العريجاء الوسطى,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي العريجاء الوسطي,العريجاء الوسطى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,validation
+تم رصد ملاحظات منشأه تجارية داخل حي العريجاء الوسطى,تم رصد ملاحظات منشاه تجاريه داخل حي العريجاء الوسطي,العريجاء الوسطى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي العريجاء الوسطى إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي العريجاء الوسطي الي معالجه مشكله ملاحظات منشاه تجاريه,العريجاء الوسطى,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,validation
+يوجد ملاحظات منشأه تجارية في حي المعيزيلة,يوجد ملاحظات منشاه تجاريه في حي المعيزيله,المعيزيلة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المعيزيلة,بلاغ عن ملاحظات منشاه تجاريه في حي المعيزيله,المعيزيلة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المعيزيلة,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المعيزيله,المعيزيلة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي المعيزيلة,تم رصد ملاحظات منشاه تجاريه داخل حي المعيزيله,المعيزيلة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,test
+يحتاج حي المعيزيلة إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المعيزيله الي معالجه مشكله ملاحظات منشاه تجاريه,المعيزيلة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,validation
+يوجد ملاحظات منشأه تجارية في حي الملقا,يوجد ملاحظات منشاه تجاريه في حي الملقا,الملقا,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي الملقا,بلاغ عن ملاحظات منشاه تجاريه في حي الملقا,الملقا,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الملقا,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الملقا,الملقا,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي الملقا,تم رصد ملاحظات منشاه تجاريه داخل حي الملقا,الملقا,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي الملقا إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الملقا الي معالجه مشكله ملاحظات منشاه تجاريه,الملقا,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي المصفاة,يوجد ملاحظات منشاه تجاريه في حي المصفاه,المصفاة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المصفاة,بلاغ عن ملاحظات منشاه تجاريه في حي المصفاه,المصفاة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المصفاة,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المصفاه,المصفاة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي المصفاة,تم رصد ملاحظات منشاه تجاريه داخل حي المصفاه,المصفاة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي المصفاة إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المصفاه الي معالجه مشكله ملاحظات منشاه تجاريه,المصفاة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي الجنادرية,يوجد ملاحظات منشاه تجاريه في حي الجنادريه,الجنادرية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي الجنادرية,بلاغ عن ملاحظات منشاه تجاريه في حي الجنادريه,الجنادرية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الجنادرية,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الجنادريه,الجنادرية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,validation
+تم رصد ملاحظات منشأه تجارية داخل حي الجنادرية,تم رصد ملاحظات منشاه تجاريه داخل حي الجنادريه,الجنادرية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,train
+يحتاج حي الجنادرية إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الجنادريه الي معالجه مشكله ملاحظات منشاه تجاريه,الجنادرية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي قرطبة,يوجد ملاحظات منشاه تجاريه في حي قرطبه,قرطبة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي قرطبة,بلاغ عن ملاحظات منشاه تجاريه في حي قرطبه,قرطبة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي قرطبة,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي قرطبه,قرطبة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي قرطبة,تم رصد ملاحظات منشاه تجاريه داخل حي قرطبه,قرطبة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي قرطبة إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي قرطبه الي معالجه مشكله ملاحظات منشاه تجاريه,قرطبة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي النرجس,يوجد ملاحظات منشاه تجاريه في حي النرجس,النرجس,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,validation
+بلاغ عن ملاحظات منشأه تجارية في حي النرجس,بلاغ عن ملاحظات منشاه تجاريه في حي النرجس,النرجس,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,validation
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي النرجس,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي النرجس,النرجس,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي النرجس,تم رصد ملاحظات منشاه تجاريه داخل حي النرجس,النرجس,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,validation
+يحتاج حي النرجس إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي النرجس الي معالجه مشكله ملاحظات منشاه تجاريه,النرجس,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي المربع,يوجد ملاحظات منشاه تجاريه في حي المربع,المربع,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المربع,بلاغ عن ملاحظات منشاه تجاريه في حي المربع,المربع,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المربع,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المربع,المربع,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,test
+تم رصد ملاحظات منشأه تجارية داخل حي المربع,تم رصد ملاحظات منشاه تجاريه داخل حي المربع,المربع,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,test
+يحتاج حي المربع إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المربع الي معالجه مشكله ملاحظات منشاه تجاريه,المربع,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,test
+يوجد ملاحظات منشأه تجارية في حي الصحافة,يوجد ملاحظات منشاه تجاريه في حي الصحافه,الصحافة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي الصحافة,بلاغ عن ملاحظات منشاه تجاريه في حي الصحافه,الصحافة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,test
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الصحافة,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الصحافه,الصحافة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي الصحافة,تم رصد ملاحظات منشاه تجاريه داخل حي الصحافه,الصحافة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,train
+يحتاج حي الصحافة إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الصحافه الي معالجه مشكله ملاحظات منشاه تجاريه,الصحافة,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,validation
+يوجد ملاحظات منشأه تجارية في حي المرسلات,يوجد ملاحظات منشاه تجاريه في حي المرسلات,المرسلات,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المرسلات,بلاغ عن ملاحظات منشاه تجاريه في حي المرسلات,المرسلات,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المرسلات,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المرسلات,المرسلات,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي المرسلات,تم رصد ملاحظات منشاه تجاريه داخل حي المرسلات,المرسلات,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي المرسلات إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المرسلات الي معالجه مشكله ملاحظات منشاه تجاريه,المرسلات,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,test
+يوجد ملاحظات منشأه تجارية في حي العقيق,يوجد ملاحظات منشاه تجاريه في حي العقيق,العقيق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي العقيق,بلاغ عن ملاحظات منشاه تجاريه في حي العقيق,العقيق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي العقيق,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي العقيق,العقيق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,validation
+تم رصد ملاحظات منشأه تجارية داخل حي العقيق,تم رصد ملاحظات منشاه تجاريه داخل حي العقيق,العقيق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,test
+يحتاج حي العقيق إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي العقيق الي معالجه مشكله ملاحظات منشاه تجاريه,العقيق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي حطين,يوجد ملاحظات منشاه تجاريه في حي حطين,حطين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,test
+بلاغ عن ملاحظات منشأه تجارية في حي حطين,بلاغ عن ملاحظات منشاه تجاريه في حي حطين,حطين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,test
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي حطين,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي حطين,حطين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي حطين,تم رصد ملاحظات منشاه تجاريه داخل حي حطين,حطين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي حطين إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي حطين الي معالجه مشكله ملاحظات منشاه تجاريه,حطين,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي العريجاء الغربية,يوجد ملاحظات منشاه تجاريه في حي العريجاء الغربيه,العريجاء الغربية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,validation
+بلاغ عن ملاحظات منشأه تجارية في حي العريجاء الغربية,بلاغ عن ملاحظات منشاه تجاريه في حي العريجاء الغربيه,العريجاء الغربية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي العريجاء الغربية,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي العريجاء الغربيه,العريجاء الغربية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي العريجاء الغربية,تم رصد ملاحظات منشاه تجاريه داخل حي العريجاء الغربيه,العريجاء الغربية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,train
+يحتاج حي العريجاء الغربية إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي العريجاء الغربيه الي معالجه مشكله ملاحظات منشاه تجاريه,العريجاء الغربية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي جامعة الامام محمد بن سعود,يوجد ملاحظات منشاه تجاريه في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي جامعة الامام محمد بن سعود,بلاغ عن ملاحظات منشاه تجاريه في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي جامعة الامام محمد بن سعود,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي جامعة الامام محمد بن سعود,تم رصد ملاحظات منشاه تجاريه داخل حي جامعه الامام محمد بن سعود,جامعة الامام محمد بن سعود,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي جامعة الامام محمد بن سعود إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي جامعه الامام محمد بن سعود الي معالجه مشكله ملاحظات منشاه تجاريه,جامعة الامام محمد بن سعود,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+يوجد ملاحظات منشأه تجارية في حي طويق,يوجد ملاحظات منشاه تجاريه في حي طويق,طويق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي طويق,بلاغ عن ملاحظات منشاه تجاريه في حي طويق,طويق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,test
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي طويق,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي طويق,طويق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي طويق,تم رصد ملاحظات منشاه تجاريه داخل حي طويق,طويق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,train
+يحتاج حي طويق إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي طويق الي معالجه مشكله ملاحظات منشاه تجاريه,طويق,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,train
+يوجد ملاحظات منشأه تجارية في حي الحائر,يوجد ملاحظات منشاه تجاريه في حي الحاير,الحائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي الحائر,بلاغ عن ملاحظات منشاه تجاريه في حي الحاير,الحائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الحائر,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الحاير,الحائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي الحائر,تم رصد ملاحظات منشاه تجاريه داخل حي الحاير,الحائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي الحائر إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الحاير الي معالجه مشكله ملاحظات منشاه تجاريه,الحائر,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,validation
+يوجد ملاحظات منشأه تجارية في حي الحزم,يوجد ملاحظات منشاه تجاريه في حي الحزم,الحزم,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,validation
+بلاغ عن ملاحظات منشأه تجارية في حي الحزم,بلاغ عن ملاحظات منشاه تجاريه في حي الحزم,الحزم,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,test
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي الحزم,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي الحزم,الحزم,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي الحزم,تم رصد ملاحظات منشاه تجاريه داخل حي الحزم,الحزم,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,train,validation
+يحتاج حي الحزم إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي الحزم الي معالجه مشكله ملاحظات منشاه تجاريه,الحزم,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,train,test
+يوجد ملاحظات منشأه تجارية في حي المونسية,يوجد ملاحظات منشاه تجاريه في حي المونسيه,المونسية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_1,train,train
+بلاغ عن ملاحظات منشأه تجارية في حي المونسية,بلاغ عن ملاحظات منشاه تجاريه في حي المونسيه,المونسية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_2,train,train
+ملاحظة ميدانية: ملاحظات منشأه تجارية في حي المونسية,ملاحظه ميدانيه ملاحظات منشاه تجاريه في حي المونسيه,المونسية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_3,train,train
+تم رصد ملاحظات منشأه تجارية داخل حي المونسية,تم رصد ملاحظات منشاه تجاريه داخل حي المونسيه,المونسية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_4,validation,train
+يحتاج حي المونسية إلى معالجة مشكلة ملاحظات منشأه تجارية,يحتاج حي المونسيه الي معالجه مشكله ملاحظات منشاه تجاريه,المونسية,ملاحظات منشأه تجارية,Public Facility,Low,augmented_ar,template_5,test,train
+القطاعات و البلديات تعدى على رصيف,القطاعات و البلديات تعدي علي رصيف,,,Roads,Medium,cleaned_original,none,,test
+النظافة بقايا حادث مروري,النظافه بقايا حادث مروري,,,Waste,Medium,cleaned_original,none,,train
+القطاعات و البلديات ملاحظات منشأه تجارية,القطاعات و البلديات ملاحظات منشاه تجاريه,,,Public Facility,Low,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة إنارة مطفأة,التنفيذ والاشراف اناره اناره مطفاه,,,Streetlight,Medium,cleaned_original,none,,test
+التنفيذ والاشراف - إنارة عمود إنارة مطفأ,التنفيذ والاشراف اناره عمود اناره مطفا,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة شارع مطفأ,اناره شارع مطفا,,,Streetlight,Medium,cleaned_original,none,,train
+القطاعات و البلديات أعمال بناء أو هدم أو حفر خارج الوقت المسموح,القطاعات و البلديات اعمال بناء او هدم او حفر خارج الوقت المسموح,,,Public Facility,Low,cleaned_original,none,,train
+النظافة سيارات - معدات مهملة أو تالفة,النظافه سيارات معدات مهمله او تالفه,,,Waste,Medium,cleaned_original,none,,train
+الصحة العامة حيوانات ضالهالكلاب و القطط,الصحه العامه حيوانات ضالهالكلاب و القطط,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات مخلفات بناء لمبنى تحت الإنشاء,القطاعات و البلديات مخلفات بناء لمبني تحت الانشاء,,,Waste,Medium,cleaned_original,none,,train
+رقابة الخدمات وجود باعه متجولين,رقابه الخدمات وجود باعه متجولين,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة رش مبيدات خارج المنزل,الصحه العامه رش مبيدات خارج المنزل,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة ملاحظات فى المقابر,الصحه العامه ملاحظات في المقابر,,,Public Facility,Low,cleaned_original,none,,validation
+طرق  ملاحظات اسفلت وحفر فى الطريق,طرق ملاحظات اسفلت وحفر في الطريق,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات خزان ارضي -بيارة بدون غطاء-منهول مكشوف,القطاعات و البلديات خزان ارضي بياره بدون غطاء منهول مكشوف,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات محل غير نظامي,القطاعات و البلديات محل غير نظامي,,,Public Facility,Low,cleaned_original,none,,train
+إنارة كيبل مكشوف,اناره كيبل مكشوف,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة عمود إنارة مطفأ,اناره عمود اناره مطفا,,,Streetlight,Medium,cleaned_original,none,,test
+القطاعات و البلديات عدم توفر الوقود بأنواعه في محطات الوقود,القطاعات و البلديات عدم توفر الوقود بانواعه في محطات الوقود,,,Public Facility,Low,cleaned_original,none,,test
+النظافة إزالة مخلفات هدميات,النظافه ازاله مخلفات هدميات,,,Waste,Medium,cleaned_original,none,,train
+القطاعات و البلديات حجز مواقف,القطاعات و البلديات حجز مواقف,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات وقوف فود ترك بمواقع غير مصرح بها,القطاعات و البلديات وقوف فود ترك بمواقع غير مصرح بها,,,Public Facility,Low,cleaned_original,none,,validation
+النظافة تدني مستوى نظافة شارع أو حي,النظافه تدني مستوي نظافه شارع او حي,,,Roads,Medium,cleaned_original,none,,train
+القطاعات و البلديات ملاحظات منشأه صحية,القطاعات و البلديات ملاحظات منشاه صحيه,,,Public Facility,Low,cleaned_original,none,,train
+النظافة حاوية ممتلئة,النظافه حاويه ممتليه,,,Waste,Medium,cleaned_original,none,,train
+النظافة إزالة مخلفات بارض فضاءغير هدميات,النظافه ازاله مخلفات بارض فضاءغير هدميات,,,Waste,Medium,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق عطل في لوحة الكترونية,صيانه المحاور و الجسور والانفاق عطل في لوحه الكترونيه,,,Public Facility,Low,cleaned_original,none,,train
+النظافة ملاحظات علي حاوية تجارية,النظافه ملاحظات علي حاويه تجاريه,,,Waste,Medium,cleaned_original,none,,test
+النظافة حاوية بمكان غير مناسب,النظافه حاويه بمكان غير مناسب,,,Waste,Medium,cleaned_original,none,,train
+الحدائق ملاحظات أخرى على الحدائق,الحدايق ملاحظات اخري علي الحدايق,,,Public Facility,Low,cleaned_original,none,,train
+النظافة حاوية تالفة,النظافه حاويه تالفه,,,Waste,Medium,cleaned_original,none,,train
+القطاعات و البلديات عدم توفر الديزل في محطات الوقود من الفئة أ,القطاعات و البلديات عدم توفر الديزل في محطات الوقود من الفيه ا,,,Public Facility,Low,cleaned_original,none,,train
+طرق  ملاحظات مطبات فى الطريق,طرق ملاحظات مطبات في الطريق,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق تسرب مياه ري,الحدايق تسرب مياه ري,,,Water Leak,High,cleaned_original,none,,train
+النظافة مخلفات داخل طريق,النظافه مخلفات داخل طريق,,,Waste,Medium,cleaned_original,none,,train
+طرق  ملاحظات أرصفة ولوحات فى الطريق,طرق ملاحظات ارصفه ولوحات في الطريق,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات مخيمات أرض فضاء,القطاعات و البلديات مخيمات ارض فضاء,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار ملاحظات أخرى على السيول,سيول و امطار ملاحظات اخري علي السيول,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار تكسر غطاء مصيدة سيول,سيول و امطار تكسر غطاء مصيده سيول,,,Public Facility,Low,cleaned_original,none,,validation
+القطاعات و البلديات سقوط ساتر أو مظلة -مبني تحت الانشاء بدون وسائل سلامه,القطاعات و البلديات سقوط ساتر او مظله مبني تحت الانشاء بدون وسايل سلامه,,,Public Facility,Low,cleaned_original,none,,test
+النظافة عدم وجود حاوية أو برميل,النظافه عدم وجود حاويه او برميل,,,Waste,Medium,cleaned_original,none,,test
+إنارة عمود بدون غطاء,اناره عمود بدون غطاء,,,Streetlight,Medium,cleaned_original,none,,validation
+النظافة شكاوى على عمال النظافة,النظافه شكاوي علي عمال النظافه,,,Waste,Medium,cleaned_original,none,,train
+إنارة إنارة غير منتظمة,اناره اناره غير منتظمه,,,Streetlight,Medium,cleaned_original,none,,train
+القطاعات و البلديات وجود باعه متجولين,القطاعات و البلديات وجود باعه متجولين,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات مواد بناء فى موقع مخالف,القطاعات و البلديات مواد بناء في موقع مخالف,,,Public Facility,Low,cleaned_original,none,,test
+الحدائق تدني نظافة مرفق حدائق,الحدايق تدني نظافه مرفق حدايق,,,Waste,Medium,cleaned_original,none,,train
+النظافة تجمع مياه بأرض فضاء,النظافه تجمع مياه بارض فضاء,,,Waste,Medium,cleaned_original,none,,train
+القطاعات و البلديات تعدى بوضع أشجار,القطاعات و البلديات تعدي بوضع اشجار,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق انكسار خط ري,الحدايق انكسار خط ري,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار غرفة سيول بدون غطاء,سيول و امطار غرفه سيول بدون غطاء,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات تعدى بوضع مظلة سيارات,القطاعات و البلديات تعدي بوضع مظله سيارات,,,Public Facility,Low,cleaned_original,none,,train
+إنارة ملاحظات أخرى عن الإنارة,اناره ملاحظات اخري عن الاناره,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة عمود آيل للسقوط,اناره عمود ايل للسقوط,,,Streetlight,Medium,cleaned_original,none,,train
+مشروع المواقف العامة مشكله في دفع أو تمديد لموقف عبر التطبيق / الموقع الالكتروني,مشروع المواقف العامه مشكله في دفع او تمديد لموقف عبر التطبيق الموقع الالكتروني,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق اشجار بحاجه الى تقليم,الحدايق اشجار بحاجه الي تقليم,,,Public Facility,Low,cleaned_original,none,,validation
+الحدائق إنارة مرفق حدائق مطفأة,الحدايق اناره مرفق حدايق مطفاه,,,Streetlight,Medium,cleaned_original,none,,train
+حفر وهبوطات على مسار الخدمة - الجهات الخدمية هبوط مسار خدمة,حفر وهبوطات علي مسار الخدمه الجهات الخدميه هبوط مسار خدمه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات كسارة فى موقع مخالف,القطاعات و البلديات كساره في موقع مخالف,,,Public Facility,Low,cleaned_original,none,,test
+الحدائق عناصر إنارة مكشوفة بمرفق حدائق,الحدايق عناصر اناره مكشوفه بمرفق حدايق,,,Streetlight,Medium,cleaned_original,none,,train
+طرق  صبات بحاجة الى إزالة,طرق صبات بحاجه الي ازاله,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار بروز أو هبوط غرفة سيول,سيول و امطار بروز او هبوط غرفه سيول,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات عدم وجود منزلقات لذوي الإعاقة,القطاعات و البلديات عدم وجود منزلقات لذوي الاعاقه,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات بيع دخان بالحبه,القطاعات و البلديات بيع دخان بالحبه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات الغبار الناجم عن أعمال التشييد و البناء,القطاعات و البلديات الغبار الناجم عن اعمال التشييد و البناء,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق تدني نظافة دورات مياه بمرفق حدائق,الحدايق تدني نظافه دورات مياه بمرفق حدايق,,,Waste,Medium,cleaned_original,none,,train
+مشروع المواقف العامة مشكلة تقنية في رفع طلب تصريح سكني,مشروع المواقف العامه مشكله تقنيه في رفع طلب تصريح سكني,,,Public Facility,Low,cleaned_original,none,,train
+النظافة حيوانات نافقة,النظافه حيوانات نافقه,,,Waste,Medium,cleaned_original,none,,train
+رقابة الخدمات مظلات باعة جائلين,رقابه الخدمات مظلات باعه جايلين,,,Public Facility,Low,cleaned_original,none,,train
+النظافة ملاحظات علي معدات النظافه,النظافه ملاحظات علي معدات النظافه,,,Waste,Medium,cleaned_original,none,,validation
+الإدارة العامة لتنفيذ السيول بروز أو هبوط غرفة سيول,الاداره العامه لتنفيذ السيول بروز او هبوط غرفه سيول,,,Public Facility,Low,cleaned_original,none,,train
+النظافة زيوت في الطريق,النظافه زيوت في الطريق,,,Waste,Medium,cleaned_original,none,,validation
+النظافة مخلفات نظافة,النظافه مخلفات نظافه,,,Waste,Medium,cleaned_original,none,,train
+مشروع المواقف العامة تم السداد لموقف ولم يتم إتمام الحجز,مشروع المواقف العامه تم السداد لموقف ولم يتم اتمام الحجز,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار عطل مصيدة سيول,سيول و امطار عطل مصيده سيول,,,Public Facility,Low,cleaned_original,none,,train
+مشروع المواقف العامة ملاحظات على مرافق المواقف العامة,مشروع المواقف العامه ملاحظات علي مرافق المواقف العامه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات بركسات مهملة رصيف / أرض فضاء,القطاعات و البلديات بركسات مهمله رصيف ارض فضاء,,,Roads,Medium,cleaned_original,none,,train
+القطاعات و البلديات مبنى متضرر,القطاعات و البلديات مبني متضرر,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة حادثة اشتباه تسمم غذائي,الصحه العامه حادثه اشتباه تسمم غذايي,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق ملاحظات على ألعاب الأطفال,الحدايق ملاحظات علي العاب الاطفال,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق ملاحظات على الملاعب,الحدايق ملاحظات علي الملاعب,,,Public Facility,Low,cleaned_original,none,,train
+مشروع المواقف العامة مشاكل تقنية غير مصنفة,مشروع المواقف العامه مشاكل تقنيه غير مصنفه,,,Public Facility,Low,cleaned_original,none,,validation
+الحدائق أشجار بحاجة إلى ري,الحدايق اشجار بحاجه الي ري,,,Public Facility,Low,cleaned_original,none,,test
+النظافة مخلفات حريق,النظافه مخلفات حريق,,,Waste,Medium,cleaned_original,none,,train
+طرق  بروز سياج أو حاجز فى الطريق,طرق بروز سياج او حاجز في الطريق,,,Public Facility,Low,cleaned_original,none,,validation
+الحدائق تأجير ألعاب داخل حديقة,الحدايق تاجير العاب داخل حديقه,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات تقسيم المبنى إلى وحدات مخالفة لرخصة البناء,القطاعات و البلديات تقسيم المبني الي وحدات مخالفه لرخصه البناء,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات مخالفات إشتراطات السكن الجماعي للأفراد,القطاعات و البلديات مخالفات اشتراطات السكن الجماعي للافراد,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار تجمع مياه أمطار,سيول و امطار تجمع مياه امطار,,,Water Leak,High,cleaned_original,none,,validation
+إنارة منهول عمود إنارة بدون غطاء,اناره منهول عمود اناره بدون غطاء,,,Streetlight,Medium,cleaned_original,none,,train
+الحدائق باعة جائلين بمرفق حدائق,الحدايق باعه جايلين بمرفق حدايق,,,Public Facility,Low,cleaned_original,none,,train
+إنارة إلتماس أو شرار بالإنارة,اناره التماس او شرار بالاناره,,,Streetlight,Medium,cleaned_original,none,,validation
+إنارة إنارة ضعيفة,اناره اناره ضعيفه,,,Streetlight,Medium,cleaned_original,none,,train
+القطاعات و البلديات بيع أو تقديم منتجات التبغ في مكان غير مصرح بها,القطاعات و البلديات بيع او تقديم منتجات التبغ في مكان غير مصرح بها,,,Public Facility,Low,cleaned_original,none,,train
+تنمية الإستثمارات ملاحظات برج اتصالات,تنميه الاستثمارات ملاحظات برج اتصالات,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق غطاء خزان أو غرفة تصريف مكشوفه,الحدايق غطاء خزان او غرفه تصريف مكشوفه,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق ملاحظات أخرى,الحدايق ملاحظات اخري,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات اقفال طريق,القطاعات و البلديات اقفال طريق,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات تدني مستوى نظافة دورات المياه في محطات الوقود,القطاعات و البلديات تدني مستوي نظافه دورات المياه في محطات الوقود,,,Waste,Medium,cleaned_original,none,,test
+الحدائق تلف احواض,الحدايق تلف احواض,,,Public Facility,Low,cleaned_original,none,,test
+القطاعات و البلديات تدني مستوى نظافة محطات الوقود,القطاعات و البلديات تدني مستوي نظافه محطات الوقود,,,Waste,Medium,cleaned_original,none,,test
+القطاعات و البلديات ملاحظات على لوحة أسعار الوقود فى المحطات,القطاعات و البلديات ملاحظات علي لوحه اسعار الوقود في المحطات,,,Public Facility,Low,cleaned_original,none,,train
+غرف التفتيش-الجهات الخدمية تجمع مياه,غرف التفتيش الجهات الخدميه تجمع مياه,,,Water Leak,High,cleaned_original,none,,validation
+رقابة الخدمات طلب دورية الأمانة,رقابه الخدمات طلب دوريه الامانه,,,Public Facility,Low,cleaned_original,none,,validation
+الحدائق شجرة ايله للسقوط,الحدايق شجره ايله للسقوط,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق تعدي على مرفق حدائق,الحدايق تعدي علي مرفق حدايق,,,Public Facility,Low,cleaned_original,none,,train
+إنارة فانوس ساقط او مفقود,اناره فانوس ساقط او مفقود,,,Streetlight,Medium,cleaned_original,none,,train
+القطاعات و البلديات بيع دخان للأطفال,القطاعات و البلديات بيع دخان للاطفال,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات عدم وجود أجهزة مجانيةهواء في محطات الوقود,القطاعات و البلديات عدم وجود اجهزه مجانيههواء في محطات الوقود,,,Public Facility,Low,cleaned_original,none,,validation
+القطاعات و البلديات عدم توفر الخدمات الأساسية في محطات الوقود,القطاعات و البلديات عدم توفر الخدمات الاساسيه في محطات الوقود,,,Public Facility,Low,cleaned_original,none,,train
+طرق  عدم اعادة عناصر الطريق,طرق عدم اعاده عناصر الطريق,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق ملاحظات على النافورة,الحدايق ملاحظات علي النافوره,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق إساءة استخدام مرفق حدائق,الحدايق اساءه استخدام مرفق حدايق,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق تجمع مياه بمرفق حدائق,الحدايق تجمع مياه بمرفق حدايق,,,Water Leak,High,cleaned_original,none,,train
+القطاعات و البلديات الوحدة النسائية - ملاحظات على المنشأه,القطاعات و البلديات الوحده النساييه ملاحظات علي المنشاه,,,Public Facility,Low,cleaned_original,none,,validation
+النظافة شجرة ساقطة,النظافه شجره ساقطه,,,Waste,Medium,cleaned_original,none,,train
+حفر جارى العمل -الجهات الخدمية تأخر اغلاق حفرية,حفر جاري العمل الجهات الخدميه تاخر اغلاق حفريه,,,Public Facility,Low,cleaned_original,none,,train
+التسمية و الترقيم لوحة إرشادية  -متضررة,التسميه و الترقيم لوحه ارشاديه متضرره,,,Public Facility,Low,cleaned_original,none,,train
+النظافة ملاحظات مكب نفايات,النظافه ملاحظات مكب نفايات,,,Waste,Medium,cleaned_original,none,,train
+القطاعات و البلديات الوحدة النسائية - مواد فاسدة أو منتهية الصلاحية,القطاعات و البلديات الوحده النساييه مواد فاسده او منتهيه الصلاحيه,,,Public Facility,Low,cleaned_original,none,,train
+وحدة المواقع المطورة إساءة استخدام ممر مشاة,وحده المواقع المطوره اساءه استخدام ممر مشاه,,,Public Facility,Low,cleaned_original,none,,test
+الصحة العامة مخالفات محلات المساج,الصحه العامه مخالفات محلات المساج,,,Public Facility,Low,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق تعدي على مرفق حدائق.,اداره التنفيذ بالحدايق تعدي علي مرفق حدايق,,,Public Facility,Low,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق تسرب مياه ري.,اداره التنفيذ بالحدايق تسرب مياه ري,,,Water Leak,High,cleaned_original,none,,train
+إنارة عمود ساقط,اناره عمود ساقط,,,Streetlight,Medium,cleaned_original,none,,validation
+مشروع المواقف العامة لوحة او جهاز آيل للسقوط او ساقطة,مشروع المواقف العامه لوحه او جهاز ايل للسقوط او ساقطه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات تجمع مياه,القطاعات و البلديات تجمع مياه,,,Water Leak,High,cleaned_original,none,,train
+مشروع المواقف العامة اخرى-المواقف العامة,مشروع المواقف العامه اخري المواقف العامه,,,Public Facility,Low,cleaned_original,none,,train
+مشروع المواقف العامة عطل أو ضرر في أجهزة الدفع,مشروع المواقف العامه عطل او ضرر في اجهزه الدفع,,,Public Facility,Low,cleaned_original,none,,validation
+القطاعات و البلديات ذبح غير نظامي للمواشى في الشارع أو خارج منشأه,القطاعات و البلديات ذبح غير نظامي للمواشي في الشارع او خارج منشاه,,,Roads,Medium,cleaned_original,none,,train
+القطاعات و البلديات تفريغ بغرفة سيول أو بأرض فضاء,القطاعات و البلديات تفريغ بغرفه سيول او بارض فضاء,,,Public Facility,Low,cleaned_original,none,,train
+حفر جارى العمل -الجهات الخدمية مخالفات مقاول حفريات,حفر جاري العمل الجهات الخدميه مخالفات مقاول حفريات,,,Public Facility,Low,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق ملاحظات جسور وأنفاق,صيانه المحاور و الجسور والانفاق ملاحظات جسور وانفاق,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات عدم وجود أو عدم تركيب شاشة عرض أسعار الوقود,القطاعات و البلديات عدم وجود او عدم تركيب شاشه عرض اسعار الوقود,,,Public Facility,Low,cleaned_original,none,,train
+إنارة محطة مفتوحة,اناره محطه مفتوحه,,,Streetlight,Medium,cleaned_original,none,,validation
+مشروع المواقف العامة التعدى على المواقف العامة أو الوقوف بشكل خاطئ,مشروع المواقف العامه التعدي علي المواقف العامه او الوقوف بشكل خاطي,,,Public Facility,Low,cleaned_original,none,,train
+طرق  صبات في ارض فضاء,طرق صبات في ارض فضاء,,,Public Facility,Low,cleaned_original,none,,train
+طرق  مخلفات اسفلت,طرق مخلفات اسفلت,,,Waste,Medium,cleaned_original,none,,train
+الصحة العامة تصنيع اغذية غير نظامي,الصحه العامه تصنيع اغذيه غير نظامي,,,Public Facility,Low,cleaned_original,none,,train
+الإدارة العامة لتنفيذ السيول غرفة سيول بدون غطاء,الاداره العامه لتنفيذ السيول غرفه سيول بدون غطاء,,,Public Facility,Low,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق ملاحظات لوحة إرشادية الطرق الرئيسية,صيانه المحاور و الجسور والانفاق ملاحظات لوحه ارشاديه الطرق الرييسيه,,,Public Facility,Low,cleaned_original,none,,validation
+التنفيذ والاشراف - طرق ملاحظات على الأرصفة,التنفيذ والاشراف طرق ملاحظات علي الارصفه,,,Public Facility,Low,cleaned_original,none,,train
+حفر وهبوطات على مسار الخدمة - الجهات الخدمية حفر وتشققات,حفر وهبوطات علي مسار الخدمه الجهات الخدميه حفر وتشققات,,,Public Facility,Low,cleaned_original,none,,train
+إنارة ملاحظات علي محطات الإنارة,اناره ملاحظات علي محطات الاناره,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة قاعدة بدون عمود,اناره قاعده بدون عمود,,,Streetlight,Medium,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة إنارة ضعيفة,التنفيذ والاشراف اناره اناره ضعيفه,,,Streetlight,Medium,cleaned_original,none,,train
+القطاعات و البلديات عدم صيانة الطرق و المواقف و الأرصفة في محطات الوقود,القطاعات و البلديات عدم صيانه الطرق و المواقف و الارصفه في محطات الوقود,,,Public Facility,Low,cleaned_original,none,,train
+التسمية و الترقيم لوحة إرشادية بارزة,التسميه و الترقيم لوحه ارشاديه بارزه,,,Public Facility,Low,cleaned_original,none,,train
+تنمية الإستثمارات لوحة اعلانيه بارزة,تنميه الاستثمارات لوحه اعلانيه بارزه,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة ملاحظات صحية علي بلاغات عربات الاغذية الفود ترك,الصحه العامه ملاحظات صحيه علي بلاغات عربات الاغذيه الفود ترك,,,Public Facility,Low,cleaned_original,none,,validation
+التنفيذ والاشراف - طرق ملاحظات على الأسفلت,التنفيذ والاشراف طرق ملاحظات علي الاسفلت,,,Public Facility,Low,cleaned_original,none,,test
+حفر وهبوطات على مسار الخدمة - الجهات الخدمية هبوط مسار خدمة خطير,حفر وهبوطات علي مسار الخدمه الجهات الخدميه هبوط مسار خدمه خطير,,,Public Facility,Low,cleaned_original,none,,train
+مشروع المواقف العامة مشكلة في استعراض الفاتورة,مشروع المواقف العامه مشكله في استعراض الفاتوره,,,Public Facility,Low,cleaned_original,none,,train
+مشروع المواقف العامة مشكلة في تسجيل الدخول,مشروع المواقف العامه مشكله في تسجيل الدخول,,,Public Facility,Low,cleaned_original,none,,validation
+الحدائق إلتماس كهربائي بمرفق حدائق,الحدايق التماس كهربايي بمرفق حدايق,,,Public Facility,Low,cleaned_original,none,,train
+غرف التفتيش-الجهات الخدمية أغطية غرف تفتيش مفقودة,غرف التفتيش الجهات الخدميه اغطيه غرف تفتيش مفقوده,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات الوحدة النسائية - تدني مستوى النظافة  أو وجود حشرات,القطاعات و البلديات الوحده النساييه تدني مستوي النظافه او وجود حشرات,,,Waste,Medium,cleaned_original,none,,validation
+وحدة المواقع المطورة اضاءه مطفاه بممر مشاة,وحده المواقع المطوره اضاءه مطفاه بممر مشاه,,,Public Facility,Low,cleaned_original,none,,test
+الإدارة العامة لتنفيذ السيول عطل مصيدة سيول,الاداره العامه لتنفيذ السيول عطل مصيده سيول,,,Public Facility,Low,cleaned_original,none,,validation
+طرق  صبات في وسط الطريق,طرق صبات في وسط الطريق,,,Public Facility,Low,cleaned_original,none,,validation
+التسمية و الترقيم عدم إنارة اللوحة الإرشادية,التسميه و الترقيم عدم اناره اللوحه الارشاديه,,,Streetlight,Medium,cleaned_original,none,,test
+تنمية الإستثمارات لوحة اعلانيه-متضررة,تنميه الاستثمارات لوحه اعلانيه متضرره,,,Public Facility,Low,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق عطل إنارة فى نفق,صيانه المحاور و الجسور والانفاق عطل اناره في نفق,,,Streetlight,Medium,cleaned_original,none,,train
+تنمية الإستثمارات اخرى-تنمية الاستثمارات-عادي,تنميه الاستثمارات اخري تنميه الاستثمارات عادي,,,Public Facility,Low,cleaned_original,none,,validation
+القطاعات و البلديات عدم وجود مواقف لذوي الإعاقة,القطاعات و البلديات عدم وجود مواقف لذوي الاعاقه,,,Public Facility,Low,cleaned_original,none,,train
+النظافة سقوط خلطة خرسانة في الشارع,النظافه سقوط خلطه خرسانه في الشارع,,,Roads,Medium,cleaned_original,none,,test
+التنفيذ والاشراف - طرق اخرى ـ تنفيذ وإشراف طرق-عادي,التنفيذ والاشراف طرق اخري ـ تنفيذ واشراف طرق عادي,,,Public Facility,Low,cleaned_original,none,,train
+حفر جارى العمل -الجهات الخدمية عدم نظافة الموقع ووجود مخلفات بعد الانتهاء من الأعمال الحفر,حفر جاري العمل الجهات الخدميه عدم نظافه الموقع ووجود مخلفات بعد الانتهاء من الاعمال الحفر,,,Waste,Medium,cleaned_original,none,,train
+إنارة تعدي على شبكة الإنارة,اناره تعدي علي شبكه الاناره,,,Streetlight,Medium,cleaned_original,none,,validation
+وحدة متنزه الملك سلمان ببنبان سوء نظافة دورات مياه بمرفق,وحده متنزه الملك سلمان ببنبان سوء نظافه دورات مياه بمرفق,,,Waste,Medium,cleaned_original,none,,validation
+القطاعات و البلديات عدم الالتزام بإحكام اغلاق وتغليف الطرود,القطاعات و البلديات عدم الالتزام باحكام اغلاق وتغليف الطرود,,,Public Facility,Low,cleaned_original,none,,validation
+التنفيذ والاشراف - إنارة إنارة غير منتظمة,التنفيذ والاشراف اناره اناره غير منتظمه,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة بروز قاعدة عمود إناره,اناره بروز قاعده عمود اناره,,,Streetlight,Medium,cleaned_original,none,,train
+تنفيذ مشروعات الخدمية ملاحظات على ألعاب الأطفال,تنفيذ مشروعات الخدميه ملاحظات علي العاب الاطفال,,,Public Facility,Low,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة مجموعة اعمدة مطفأه,التنفيذ والاشراف اناره مجموعه اعمده مطفاه,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة قطع كيبل,اناره قطع كيبل,,,Streetlight,Medium,cleaned_original,none,,train
+إنارة عمود مصدوم,اناره عمود مصدوم,,,Streetlight,Medium,cleaned_original,none,,test
+مشروع المواقف العامة عدم وصول رسائل الرمز المؤقت أو الاشعارات,مشروع المواقف العامه عدم وصول رسايل الرمز الموقت او الاشعارات,,,Public Facility,Low,cleaned_original,none,,train
+الإدارة العامة لتنفيذ السيول ملاحظات حفريات سيول,الاداره العامه لتنفيذ السيول ملاحظات حفريات سيول,,,Public Facility,Low,cleaned_original,none,,train
+رقابة الخدمات ذبح غير نظامي للمواشى في الشارع أو خارج منشأه,رقابه الخدمات ذبح غير نظامي للمواشي في الشارع او خارج منشاه,,,Roads,Medium,cleaned_original,none,,train
+رقابة الخدمات وقوف فود ترك بمواقع غير مصرح بها,رقابه الخدمات وقوف فود ترك بمواقع غير مصرح بها,,,Public Facility,Low,cleaned_original,none,,validation
+التنفيذ والاشراف - إنارة عمود ساقط,التنفيذ والاشراف اناره عمود ساقط,,,Streetlight,Medium,cleaned_original,none,,train
+صيانة المرافق أعطال وملاحظات علي  المنشئات,صيانه المرافق اعطال وملاحظات علي المنشيات,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق عدم وجود منزلقات لذوي الإعاقة,الحدايق عدم وجود منزلقات لذوي الاعاقه,,,Public Facility,Low,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة إلتماس أو شرار بالإنارة,التنفيذ والاشراف اناره التماس او شرار بالاناره,,,Streetlight,Medium,cleaned_original,none,,train
+وحدة المواقع المطورة تسرب مياه في ممر مشاة,وحده المواقع المطوره تسرب مياه في ممر مشاه,,,Water Leak,High,cleaned_original,none,,train
+القطاعات و البلديات عدم وجود دورات مياه عامه في محطات الوقود,القطاعات و البلديات عدم وجود دورات مياه عامه في محطات الوقود,,,Water Leak,High,cleaned_original,none,,test
+إدارة التنفيذ بالحدائق أشجار بحاجة إلى تقليم,اداره التنفيذ بالحدايق اشجار بحاجه الي تقليم,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق عمود إنارة آيل للسقوط بمرفق حدائق,الحدايق عمود اناره ايل للسقوط بمرفق حدايق,,,Streetlight,Medium,cleaned_original,none,,train
+غرف التفتيش-الجهات الخدمية تعديل منسوب غرف التفتيش,غرف التفتيش الجهات الخدميه تعديل منسوب غرف التفتيش,,,Public Facility,Low,cleaned_original,none,,train
+تنفيذ مشروعات الخدمية مخلفات إنشاء حديقة,تنفيذ مشروعات الخدميه مخلفات انشاء حديقه,,,Waste,Medium,cleaned_original,none,,validation
+صيانة المرافق كتابات مسيئة,صيانه المرافق كتابات مسييه,,,Public Facility,Low,cleaned_original,none,,validation
+تنمية الإستثمارات ملاحظات ماكينة صرافة,تنميه الاستثمارات ملاحظات ماكينه صرافه,,,Public Facility,Low,cleaned_original,none,,validation
+تنمية الإستثمارات عدم إنارة اللوحة الاعلانيه,تنميه الاستثمارات عدم اناره اللوحه الاعلانيه,,,Streetlight,Medium,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق تدني نظافة مرفق حدائق,اداره التنفيذ بالحدايق تدني نظافه مرفق حدايق,,,Waste,Medium,cleaned_original,none,,train
+وحدة متنزه الملك سلمان ببنبان تدني نظافة مرفق,وحده متنزه الملك سلمان ببنبان تدني نظافه مرفق,,,Waste,Medium,cleaned_original,none,,test
+إنارة كيبل هوائي,اناره كيبل هوايي,,,Streetlight,Medium,cleaned_original,none,,test
+إدارة التنفيذ بالحدائق عناصر إنارة مكشوفة بمرفق حدائق.,اداره التنفيذ بالحدايق عناصر اناره مكشوفه بمرفق حدايق,,,Streetlight,Medium,cleaned_original,none,,test
+صيانة المحاور و الجسور والأنفاق جسر  مشاة متضرر,صيانه المحاور و الجسور والانفاق جسر مشاه متضرر,,,Public Facility,Low,cleaned_original,none,,test
+إدارة التنفيذ بالحدائق سقوط ساتر او عدم وجود وسائل سلامة,اداره التنفيذ بالحدايق سقوط ساتر او عدم وجود وسايل سلامه,,,Public Facility,Low,cleaned_original,none,,test
+صيانة المرافق أعطال وملاحظات فى دورات المياه,صيانه المرافق اعطال وملاحظات في دورات المياه,,,Water Leak,High,cleaned_original,none,,train
+تنفيذ مشروعات الخدمية اشجار بحاجة الى تقليم,تنفيذ مشروعات الخدميه اشجار بحاجه الي تقليم,,,Public Facility,Low,cleaned_original,none,,validation
+حفر جارى العمل -الجهات الخدمية حفرية بدون وسائل السلامة,حفر جاري العمل الجهات الخدميه حفريه بدون وسايل السلامه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات عدم الالتزام بالنظافة الشخصية للعاملين داخل المنشأة,القطاعات و البلديات عدم الالتزام بالنظافه الشخصيه للعاملين داخل المنشاه,,,Waste,Medium,cleaned_original,none,,train
+أعلام ملاحظات على الأعلام,اعلام ملاحظات علي الاعلام,,,Public Facility,Low,cleaned_original,none,,train
+الحدائق عدم وجود حماية لأعمال الحفريات,الحدايق عدم وجود حمايه لاعمال الحفريات,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة محلات غير نظامية لجمع الملابس المستعملة,الصحه العامه محلات غير نظاميه لجمع الملابس المستعمله,,,Public Facility,Low,cleaned_original,none,,train
+تنمية الإستثمارات اخرى-تنمية الاستثمارات-خطير,تنميه الاستثمارات اخري تنميه الاستثمارات خطير,,,Public Facility,Low,cleaned_original,none,,train
+سيول و أمطار تفريغ بغرفة سيول,سيول و امطار تفريغ بغرفه سيول,,,Public Facility,Low,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق احتجاز بمصعد جسر مشاة,صيانه المحاور و الجسور والانفاق احتجاز بمصعد جسر مشاه,,,Public Facility,Low,cleaned_original,none,,train
+الصحة العامة مخالفات اشتراطات صحية داخل مجمع سكني,الصحه العامه مخالفات اشتراطات صحيه داخل مجمع سكني,,,Public Facility,Low,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق إساءة إستخدام مرفق حدائق.,اداره التنفيذ بالحدايق اساءه استخدام مرفق حدايق,,,Public Facility,Low,cleaned_original,none,,validation
+حفر جارى العمل -الجهات الخدمية شكوى على أعمال حفر,حفر جاري العمل الجهات الخدميه شكوي علي اعمال حفر,,,Public Facility,Low,cleaned_original,none,,train
+صيانة المحاور و الجسور والأنفاق عطل مصعد مشاه,صيانه المحاور و الجسور والانفاق عطل مصعد مشاه,,,Public Facility,Low,cleaned_original,none,,test
+حفر جارى العمل -الجهات الخدمية إنكسار أنابيب مياه,حفر جاري العمل الجهات الخدميه انكسار انابيب مياه,,,Water Leak,High,cleaned_original,none,,train
+أعلام أعلام مركبة بطريقة خاطئة,اعلام اعلام مركبه بطريقه خاطيه,,,Public Facility,Low,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة ملاحظات على معدات صيانة الإنارة,التنفيذ والاشراف اناره ملاحظات علي معدات صيانه الاناره,,,Streetlight,Medium,cleaned_original,none,,validation
+التنفيذ والاشراف - إنارة قاعدة بدون عمود,التنفيذ والاشراف اناره قاعده بدون عمود,,,Streetlight,Medium,cleaned_original,none,,train
+التنفيذ والاشراف - إنارة محطة مطفأة,التنفيذ والاشراف اناره محطه مطفاه,,,Streetlight,Medium,cleaned_original,none,,train
+التنفيذ والاشراف - طرق اخرى ـ تنفيذ وإشراف طرق-خطير,التنفيذ والاشراف طرق اخري ـ تنفيذ واشراف طرق خطير,,,Public Facility,Low,cleaned_original,none,,train
+أعلام ملاحظات على سياج,اعلام ملاحظات علي سياج,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات الوحدة النسائية - عدم وجود تسعيرة مشاغل,القطاعات و البلديات الوحده النساييه عدم وجود تسعيره مشاغل,,,Public Facility,Low,cleaned_original,none,,train
+أعلام أعلام ساقطة,اعلام اعلام ساقطه,,,Public Facility,Low,cleaned_original,none,,train
+القطاعات و البلديات ملاحظات على اجهزة الدفع الالكترونى فى المحطات,القطاعات و البلديات ملاحظات علي اجهزه الدفع الالكتروني في المحطات,,,Public Facility,Low,cleaned_original,none,,train
+الإدارة العامة لتنفيذ السيول تجمع مياه,الاداره العامه لتنفيذ السيول تجمع مياه,,,Water Leak,High,cleaned_original,none,,train
+الإدارة العامة لتنفيذ السيول عدم وجود معابر حفرية,الاداره العامه لتنفيذ السيول عدم وجود معابر حفريه,,,Public Facility,Low,cleaned_original,none,,validation
+صيانة المحاور و الجسور والأنفاق تجمع مياة داخل نفق,صيانه المحاور و الجسور والانفاق تجمع مياه داخل نفق,,,Public Facility,Low,cleaned_original,none,,train
+أعلام علم دوله ملفوف,اعلام علم دوله ملفوف,,,Public Facility,Low,cleaned_original,none,,train
+تنمية الإستثمارات لوحة اعلانيه ايله للسقوط أو ساقطه,تنميه الاستثمارات لوحه اعلانيه ايله للسقوط او ساقطه,,,Public Facility,Low,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق إنارة مرفق حدائق مطفأة,اداره التنفيذ بالحدايق اناره مرفق حدايق مطفاه,,,Streetlight,Medium,cleaned_original,none,,train
+إدارة التنفيذ بالحدائق سوء نظافة دورات مياه بمرفق حدائق,اداره التنفيذ بالحدايق سوء نظافه دورات مياه بمرفق حدايق,,,Waste,Medium,cleaned_original,none,,train
+التنفيذ والاشراف - طرق هبوط في الرصيف,التنفيذ والاشراف طرق هبوط في الرصيف,,,Roads,Medium,cleaned_original,none,,train
+الحدائق - إدارة المشاريع  ملاحظات على العاب الاطفال,الحدايق اداره المشاريع ملاحظات علي العاب الاطفال,,,Public Facility,Low,cleaned_original,none,,train
+nan,nan,,,Public Facility,Low,cleaned_original,none,,test

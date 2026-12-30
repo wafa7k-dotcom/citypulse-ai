@@ -1,0 +1,16 @@
+Accuracy: 0.9892
+Macro F1: 0.8150
+Weighted F1: 0.9868
+
+                 precision    recall  f1-score   support
+
+Public Facility       0.98      1.00      0.99        43
+          Roads       1.00      0.98      0.99        66
+    Streetlight       1.00      1.00      1.00         6
+        Traffic       1.00      1.00      1.00        65
+          Waste       0.83      1.00      0.91         5
+     Water Leak       0.00      0.00      0.00         1
+
+       accuracy                           0.99       186
+      macro avg       0.80      0.83      0.81       186
+   weighted avg       0.98      0.99      0.99       186

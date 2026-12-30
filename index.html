@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityPulse AI</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #1f3c88;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 140px;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 16px;
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #1f3c88;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #18316f;
+    }
+
+    .result {
+      margin-top: 20px;
+      padding: 16px;
+      background: #eef3ff;
+      border-radius: 10px;
+      display: none;
+    }
+
+    .error {
+      margin-top: 20px;
+      padding: 16px;
+      background: #ffecec;
+      color: #a40000;
+      border-radius: 10px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CityPulse AI</h1>
+    <p>اكتبي البلاغ وسيقوم النظام بتصنيفه وتحديد أولويته.</p>
+
+    <textarea id="reportText" placeholder="مثال: يوجد حفرة كبيرة في الطريق الرئيسي"></textarea>
+
+    <button onclick="classifyReport()">تحليل البلاغ</button>
+
+    <div id="resultBox" class="result">
+      <p><strong>التصنيف:</strong> <span id="category"></span></p>
+      <p><strong>الأولوية:</strong> <span id="priority"></span></p>
+    </div>
+
+    <div id="errorBox" class="error"></div>
+  </div>
+
+  <script>
+    async function classifyReport() {
+      const text = document.getElementById("reportText").value.trim();
+      const resultBox = document.getElementById("resultBox");
+      const errorBox = document.getElementById("errorBox");
+
+      resultBox.style.display = "none";
+      errorBox.style.display = "none";
+
+      if (!text) {
+        errorBox.textContent = "يرجى كتابة بلاغ أولًا.";
+        errorBox.style.display = "block";
+        return;
+      }
+
+      try {
+        const response = await fetch("http://127.0.0.1:8000/predict", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ text: text })
+        });
+
+        if (!response.ok) {
+          throw new Error("تعذر تحليل البلاغ.");
+        }
+
+        const data = await response.json();
+
+        document.getElementById("category").textContent = data.category;
+        document.getElementById("priority").textContent = data.priority;
+
+        resultBox.style.display = "block";
+      } catch (error) {
+        errorBox.textContent = "حدث خطأ أثناء الاتصال بالخادم.";
+        errorBox.style.display = "block";
+      }
+    }
+  </script>
+</body>
+</html>
